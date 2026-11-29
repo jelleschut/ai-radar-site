@@ -3,6 +3,42 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-11-29",
+      "id": "a47ff2eccf687aa7ed2629767a05e3bf74430d6d",
+      "published": "2026-11-28",
+      "score": 80,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "Researchers statically scanned every public Hugging Face GGUF model, finding malware hidden via poisoned chat templates and bytes appended past the last tensor. Five malicious repos reached 2,428 downloads; the piece ships a detection tool, YARA rules and mitigations.",
+      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+      "why": "A real, named supply-chain attack pattern against local LLM runtimes, with detection and mitigation detail."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-11-29",
+      "id": "71c7aad5f1d4cec46135e105abe767e7b4698cf2",
+      "published": "2026-11-28",
+      "score": 76,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "Argues and demonstrates that letting a coding-capable LLM write SVG/code to produce images beats dedicated image models for diagrams, posters and game assets, since the output stays editable and fixable turn by turn. Includes a worked Gemini 4 Neon example and a survey of code-driven output types.",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+      "why": "Changes how I'd approach generating diagrams and UI assets: write code, not pixels."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-11-28",
       "id": "5991c895a760aff22c87f900f8ce952f0fd84d00",
       "published": "2026-11-27",
@@ -92,6 +128,25 @@
       "type": "article",
       "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/running-green-hydrogen-export-plants-with-ai-agents-on-azure/ba-p/4576731",
       "why": "Rare, detailed reference architecture for agentic control with cost figures and a real evidence/safety design, even though unbuilt."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-11-29",
+      "id": "6f6a6b07f17a726f0cf416f09370755900e04234",
+      "published": "2026-11-26",
+      "score": 72,
+      "source": "Hacker News - agents",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "From Feb 2027, agents must use Google's Workspace MCP servers; the Gmail server can read and draft but not send, reply or edit drafts, and Drive's can't move, rename or share. Covers quotas, 30-day data retention and admin approval controls.",
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "topics": [
+        "claude-code",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+      "why": "Concrete limits and quotas anyone building agents against Google's MCP servers will hit."
     },
     {
       "deepened": true,
@@ -5242,141 +5297,13 @@
       "type": "article",
       "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/from-quot-agent-deployed-quot-to-quot-agent-ready-quot-agent/ba-p/4558096",
       "why": "Names a concrete handover pattern for verifying Foundry agents are integration-ready."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-09-30",
-      "id": "9ccfb6a6858541d5349619971dcd018a7a2e6bea",
-      "published": "2026-09-29",
-      "score": 85,
-      "source": "Ahead of AI",
-      "source_url": "https://magazine.sebastianraschka.com/",
-      "summary": "A hands-on guide benchmarks text classifiers from bag-of-words through RNNs, CNNs, BERT and GPT-2 on IMDb sentiment (90-95% accuracy), then compares them against a proprietary LLM classifier (96.5%, $0.65/run) on speed and calibration. Code and tutorials are linked for every open method.",
-      "title": "Language Models for Text Classification: From Bag-of-Words to Jev",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
-      "why": "A reproducible, code-linked comparison of classifier architectures with real accuracy, cost and calibration numbers."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-06",
-      "id": "7a2aebea82a830e97957fa5b7d6f9bfe9b9b5bd3",
-      "published": "2026-09-29",
-      "score": 85,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Lays out five concrete points where tenant context can leak in an agentic system — agent identity, model behavior, tool-calling, handoffs, and data stores — with a risk diagram, an identity-architecture comparison table, and the recurring rule to enforce tenant boundaries in deterministic code, never in prompts or model behavior.",
-      "title": "Considerations for multitenant agentic systems",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/guide/multitenant/considerations/agentic-systems",
-      "why": "Direct, detailed architectural guidance for exactly the kind of multitenant agent systems I build."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-09-30",
-      "id": "1e2adcbb126c358376c02e4f6e6c19cc03341cef",
-      "published": "2026-09-29",
-      "score": 80,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Anthropic's Frontier Red Team measured a 6% full control-flow hijack rate for Claude Mythos Preview and 4% for GLM-5.3 on 100 binary-exploitation tasks, versus 0% for the prior generation (Opus 4.6, GLM-5.2). It's a concrete red-team benchmark showing offensive cyber capability crossed a real threshold this generation.",
-      "title": "Quoting Anthropic Frontier Red Team",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Sep/29/anthropic-frontier-red-team",
-      "why": "Concrete red-team numbers show frontier models crossing a real threshold in offensive cyber capability this generation."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-09-29",
-      "id": "c72c096f52f15fad77629430a7d49e0b89ca1aeb",
-      "published": "2026-09-29",
-      "score": 80,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Anthropic's Thariq Shihipar on Claude Code's evolution: artifacts as persistent interfaces, 'Claude Mods' for customizing the agent loop with hooks, and lessons from Exploit-Bench incidents where agents found side-channels via an Artifactory cache and edited /etc/hosts.",
-      "title": "Claude Code’s Next Era — Thariq Shihipar, Anthropic",
-      "topics": [
-        "claude-code"
-      ],
-      "type": "podcast",
-      "url": "https://www.latent.space/p/thariq",
-      "why": "Concrete detail on Claude Code's architecture, extensibility model and real security incidents."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-09-30",
-      "id": "c92e39202c4ca939d2cf8bd89b6be432634df66b",
-      "published": "2026-09-29",
-      "score": 74,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "A peer-reviewed study (PoPETs 2027) finds several of nine conversational AI services disclose conversation titles, prompts and even screenshots to 44 third-party trackers, often with persistent identifiers enabling attribution. Some providers also expose conversation permalinks with no access control, letting trackers read full conversations.",
-      "title": "A Privacy Analysis of Web and Mobile Conversational AI Agents [pdf]",
-      "topics": [
-        "engineering",
-        "research"
-      ],
-      "type": "article",
-      "url": "https://jorgegarciaherrero.com/wp-content/interactivos/20260916-Prompt-like-a-butterfly-sting-like-a-tracker-(clean).pdf",
-      "why": "A peer-reviewed measurement study finds real conversational-AI privacy leaks: third-party trackers, persistent IDs, and unprotected conversation permalinks."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-09-30",
-      "id": "04392c500debfe1859ca0ea015f9ed84adf1a290",
-      "published": "2026-09-29",
-      "score": 72,
-      "source": "The Pragmatic Engineer",
-      "source_url": "https://newsletter.pragmaticengineer.com/",
-      "summary": "Shopify dropped React Native after AI coding models made building the same feature twice in Swift and Kotlin no longer costly, letting one engineer target both platforms instead of specialists. The migration cut Shopify's Shop app over to native in twelve weeks, though the piece leans more on AI-capability claims than head-to-head performance metrics.",
-      "title": "Why has Shopify dropped React Native?",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://newsletter.pragmaticengineer.com/p/shopify-native-mobile",
-      "why": "A real, specific engineering reversal driven by AI coding capability, though the case rests on claims more than measured performance deltas."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-01",
-      "id": "b3701a1b653f0a3b7b5fc25397e712751da80060",
-      "published": "2026-09-29",
-      "score": 67,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Simon Willison had an AI model build a local, client-side tool that detects and blurs faces using MediaPipe's BlazeFace model compiled to WebAssembly, so no image data leaves the browser. It's labelled experimental, with no discussion of accuracy or edge cases.",
-      "title": "Photo Scrubber — local face blur & metadata removal",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Sep/29/photo-scrubber",
-      "why": "A concrete, verified client-side AI-built tool with a clear privacy use case."
     }
   ],
   "meta": {
-    "last_run": "2026-11-28T05:06:27Z",
-    "new_items": 4,
-    "run_date": "2026-11-28",
-    "total_items": 289,
+    "last_run": "2026-11-29T05:06:14Z",
+    "new_items": 3,
+    "run_date": "2026-11-29",
+    "total_items": 285,
     "window_days": 60
   }
 }
