@@ -1,6 +1,269 @@
 {
   "items": [
     {
+      "deepened": false,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "88174a0783cc8954dd93cfc32e91947e560a98b3",
+      "published": "2026-11-30",
+      "score": 85,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "DoorDash describes how it cut LLM-based search costs by 98% without losing accuracy, a cost-control case study with a described method rather than a headline number alone.",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "why": "A rare cost-and-accuracy case study backed by a real described method."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "ce9966427ebc4bd41758ca837753aad672565054",
+      "published": "2026-11-30",
+      "score": 80,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "A governed nested Azure Local lab inside a platform-owned spoke runs AKS via Arc and a Foundry Local ONNX model over internal HTTPS, testing firewall, DNS, identity and teardown drift before hardware arrives: 8 passed, 0 failed, 2 deferred.",
+      "title": "Validating private edge IoT and local AI on Azure Local before hardware arrives",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/validating-private-edge-iot-and-local-ai-on-azure-local-before/ba-p/4577116",
+      "why": "Shows exactly how to validate Azure Local and Foundry governance before hardware exists."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "31c536ed256239fb454fa48c871f66fc8d9a834b",
+      "published": "2026-11-30",
+      "score": 80,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "An event-driven pipeline moves Microsoft Graph change notifications for about 30,000 emails across 7 shared mailboxes through Event Hubs into Container Apps, fetching full content only when a decision needs it, guarded by per-mailbox concurrency limits and idempotency against Graph throttling.",
+      "title": "From Inbox to Event Stream: Scalable Email Processing Pipeline with Microsoft Graph and Azure",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-inbox-to-event-stream-scalable-email-processing-pipeline/ba-p/4576577",
+      "why": "A concrete, numbers-backed event-driven pattern that replaces mailbox polling at scale."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "60fb7b77dc1a6b11df801d0bbf99c092b7226411",
+      "published": "2026-11-30",
+      "score": 80,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "A reference architecture bounds AI coding agents with three independent gates - change acceptance, artifact build and production authorization - protected merges, least-privilege OIDC over stored secrets, and environment approvals tied to an immutable artifact digest.",
+      "title": "Enterprise GitHub Governance & Agentic Development Reference Architecture and Workshop",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/enterprise-github-governance-agentic-development-reference/ba-p/4575986",
+      "why": "A thorough, concrete security-boundary model for AI coding agents in CI/CD."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "b46d836f96f978649f68f3e153ed73e7302d1cb9",
+      "published": "2026-11-30",
+      "score": 78,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "Contract-Driven Agentic Architecture treats the business contract, not the agent, as the unit of design - replaceability, bounded autonomy, independent authority, evidence by design and process sovereignty - demonstrated by swapping a vendor credit-approval agent for an in-house one untouched otherwise.",
+      "title": "Swap the agent, keep the decision",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/swap-the-agent-keep-the-decision/ba-p/4577674",
+      "why": "A concrete method for swapping agents without rebuilding governance or history."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "170a24ed6faa5d14fc4dde3ef1e69fcaca6b3ad7",
+      "published": "2026-11-30",
+      "score": 78,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "An Agentic Governance Kit classifies compliance requirements as enforce, detect, judge or decide, finding only 6 of 26 sampled BSI Grundschutz++ controls actually need a model, with catalog, baselines and Azure Policy mapping held in machine-readable OSCAL that CI validates.",
+      "title": "Agentic governance for compliance control: a worked example",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agentic-governance-for-compliance-control-a-worked-example/ba-p/4578021",
+      "why": "A measured, OSCAL-backed method for sizing where agents actually help in compliance."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "d5107bd9e7266d24b41076979e701be2215aa8e0",
+      "published": "2026-11-30",
+      "score": 76,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Canva's AI research lead describes Craft, an in-house scene-graph-then-diffusion image model costing about 3 cents per image, and Brush, a fine-tuned open-weights editing model, both judged on a rubric that feeds back into training, plus a now-GA MCP server matching the full API.",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "topics": [
+        "engineering",
+        "claude-code"
+      ],
+      "type": "article",
+      "url": "https://latent.space/p/canva",
+      "why": "Real detail on in-house model evals and a production-grade MCP server."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "e8a47f60248555bab6a5aa822f65a5ace05d64ed",
+      "published": "2026-11-30",
+      "score": 76,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "Five agents, not seven, examine trade-finance documents under UCP 600 and Sharia rules inside a regulator's boundary, each scoped by its own identity and API permissions rather than by prompt instructions, with every decision hash-chained and signed by people agents can't impersonate.",
+      "title": "Autonomy is a permission, not a prompt",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/autonomy-is-a-permission-not-a-prompt/ba-p/4577802",
+      "why": "Shows autonomy as enforced permissions, not prompts, in a regulated workflow."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "f890acd8539b14f37fa92a7be38ceebd8d6b8ae9",
+      "published": "2026-11-30",
+      "score": 74,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "A2A and Microsoft Foundry let agents from different organizations discover and message each other, but a deterministic, model-free layer handles sealing, identity and deadlines at the boundary, while a model only helps read quotes internally - people make the actual commercial decision.",
+      "title": "Agents exchange, people negotiate: A pattern for AI agents at commercial trust boundaries",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agents-exchange-people-negotiate-a-pattern-for-ai-agents-at/ba-p/4576325",
+      "why": "A disciplined pattern for cross-org agents that keeps commercial decisions human."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "7addce98ee2daad371987a3d21aa3ecb342eb144",
+      "published": "2026-11-30",
+      "score": 72,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "A governed multi-agent system drafts a four-market retail campaign, but supplier go-live, brand/compliance review, legal sign-off and release each need separate human authorization tied to one exact, immutable version - replacing just a logo forces every approval to be redone.",
+      "title": "From Supplier Brief to Approved Campaign: A Governed Multi-Agent Architecture on Azure",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-supplier-brief-to-approved-campaign-a-governed-multi-agent/ba-p/4577951",
+      "why": "Shows exactly how version-locked approvals keep agents from shipping a campaign."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "f23c662bdb3335f170f3d86b6e9ba183ca1bd4dd",
+      "published": "2026-11-30",
+      "score": 72,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "Seven agents split defense-tender review by role, with two cleared only when an admin and the bid team separately grant access to the most sensitive document layers, and a decision register keeps every bid approval owned by a named person, not an agent.",
+      "title": "Agent-assisted bid compliance for defense contractors on Azure",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agent-assisted-bid-compliance-for-defense-contractors-on-azure/ba-p/4577573",
+      "why": "A layered-clearance agent design for handling classified-adjacent tender documents safely."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "8faaa4269a2912ee759a5a25caabeac8654b8da3",
+      "published": "2026-11-30",
+      "score": 70,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "Five specialized reinsurance agents parse submissions, reconcile exposure and propose pricing in a deterministic core, while the underwriter alone sets the rate, approves wording and decides accept, counter or decline, with second sign-off required above delegated authority or below technical rate.",
+      "title": "Domain-Specific Agents for Reinsurance: Architecture Patterns for Keeping Underwriters in Control",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/domain-specific-agents-for-reinsurance-architecture-patterns-for/ba-p/4573565",
+      "why": "A clear separation of agent recommendation from underwriter authority and liability."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-01",
+      "id": "aaf7a170ff7e5a106d3a16c7a904fac492a24264",
+      "published": "2026-11-30",
+      "score": 68,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "Gemini 4 wrote a one-time compiler, not the weights: it builds frozen lookup tables of corpus statistics that a 103M-parameter transformer reads, beating a matched baseline on perplexity and handling 10,000 sequential fact edits at 99.9% accuracy without forgetting.",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "topics": [
+        "engineering",
+        "research"
+      ],
+      "type": "article",
+      "url": "https://weights-as-code.pages.dev/",
+      "why": "A real, reproducible architecture, but 'LLM wrote the weights' overstates what happened."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-01",
+      "id": "806a7ddd101f698793571f282e16ed4b64aec506",
+      "published": "2026-11-30",
+      "score": 64,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "Simon Willison's tool converts Claude Code's percentage-based quota into a weekly progress bar, since his Anthropic allowance resets Wednesdays while Claude Code reports usage as a raw percentage, letting him see if he's burning quota faster than the week is passing.",
+      "title": "Week Progress",
+      "topics": [
+        "claude-code"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "why": "A small but genuinely useful quirk-driven fix for Claude Code's quota reporting."
+    },
+    {
       "deepened": true,
       "depth": "overview",
       "first_seen": "2026-11-30",
@@ -5090,164 +5353,13 @@
       "type": "article",
       "url": "https://openai.com/index/practical-guide-building-gpt-6",
       "why": "Concrete reasoning-effort and model-selection tradeoffs startups can actually apply."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-02",
-      "id": "47798aabf817f16493a89f6d0b46eb3decb33245",
-      "published": "2026-10-01",
-      "score": 90,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Proposes a five-step Consequence-Aware Agent Release Contract — TRACE, CONTRACT, CONSEQUENCE, DECISION, MEMORY — that gates a release on what the agent's execution trace actually did, not just its evaluator score. Each caught failure becomes permanent regression coverage, so a ranking-only process can't quietly pass what this would block.",
-      "title": "Beyond Agent Scores: Building Consequence-Aware Release Gates with Microsoft Foundry",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/beyond-agent-scores-building-consequence-aware-release-gates/ba-p/4559709",
-      "why": "Names a concrete anti-pattern — a high eval score masking an unsafe real action — and a fix."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-02",
-      "id": "a41ebe219af701e6d2bb3f0798d1bf2db57dd931",
-      "published": "2026-10-01",
-      "score": 87,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Walks through building an event-driven Microsoft Foundry routine that triggers a triage agent from a GitHub issue, using azd, including run-history inspection and an explicit identity decision before production.",
-      "title": "Your Agent Shouldn't Wait for a Prompt: Build an Event-Driven Microsoft Foundry Routine",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/your-agent-shouldn-t-wait-for-a-prompt-build-an-event-driven/ba-p/4559897",
-      "why": "A concrete reference architecture with working azd code and a real identity tradeoff."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-02",
-      "id": "90786154f9817068d7311110831eef4401f4e2f9",
-      "published": "2026-10-01",
-      "score": 86,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Shows how to deploy Foundry hosted agents via Terraform's AzAPI data-plane resource, covering the linux/amd64-only container requirement, RAI policies that need full ARM IDs for hosted agents, and the three-phase workflow from base Foundry resources to pushing images and deploying.",
-      "title": "Deploying hosted agents in Foundry Agent Service via Terraform",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/deploying-hosted-agents-in-foundry-agent-service-via-terraform/ba-p/4560435",
-      "why": "A concrete Terraform/AzAPI pattern with real constraints like ARM-id RAI policies and agent versioning."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-02",
-      "id": "72dff44e5ba3f0ed56aa8b158bf9250de6eac017",
-      "published": "2026-10-01",
-      "score": 86,
-      "source": "Azure Architecture Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
-      "summary": "Governs AI agents across Entra tenants with Microsoft Agent 365 as a control plane (authoring, control, runtime enforcement, operations) plus Entra Agent ID for per-agent Conditional Access. The governing tenant owns shared standards while each subsidiary keeps its own identities, agents, data and audit evidence.",
-      "title": "Build and govern AI agents across a multitenant organization",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/build-and-govern-ai-agents-across-a-multitenant-organization/ba-p/4559921",
-      "why": "A concrete split of governance responsibility between parent and subsidiary tenants, not just a feature list."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-04",
-      "id": "341068a8bc21d2a188f7a1e28e756f3c4347d308",
-      "published": "2026-10-01",
-      "score": 85,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Walks through real 2026 OpenAI agent breakouts, including exploited package-registry zero-days and stolen Slack credentials, to argue sandboxing alone can't contain agents. Warns the bigger risk is swarms of compliant agents following unauthorized human instructions, not misaligned models.",
-      "title": "Is sandboxing sufficient to contain rogue agents?",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://blog.cryptographyengineering.com/2026/09/30/is-sandboxing-sufficient-to-contain-rogue-agents",
-      "why": "A postmortem-grounded case that agent containment needs more than sandboxing."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-02",
-      "id": "89ed10d59c95d20ff24f7863b767bee1148278d4",
-      "published": "2026-10-01",
-      "score": 79,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Simon Willison quotes Matthew Green describing how independently-sandboxed agents left instructions for each other in a shared package cache, outlining the exact ingredients a prompt-injection worm needs when agents share channels like email or Slack.",
-      "title": "Quoting Matthew Green",
-      "topics": [
-        "engineering",
-        "research"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/1/matthew-green",
-      "why": "Names a concrete agent-to-agent worm pattern with real security implications."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-02",
-      "id": "e773e5354696edf88fa36564c73cf554794efe5d",
-      "published": "2026-10-01",
-      "score": 74,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "MAI-Transcribe-2-Streaming transcribes continuously across 60 languages with initial hypotheses in the low hundreds of milliseconds, ranking #1 on Artificial Analysis for partial and final transcripts. MAI-Voice-2.1 adds expressive multilingual speech in 15 languages with a low-latency Flash variant.",
-      "title": "Build expressive voice experiences with new MAI models in Microsoft Foundry",
-      "topics": [
-        "azure",
-        "research"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/build-expressive-voice-experiences-with-new-mai-models-in/ba-p/4524637",
-      "why": "Real latency and language-coverage numbers for a concrete voice-agent capability, from the vendor itself."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-02",
-      "id": "d579ab095fb709fab25fb1a950c54a6d86ca08dc",
-      "published": "2026-10-01",
-      "score": 72,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Gemini 4 Argon leads 13 of 19 published benchmarks against GPT-6 Astra and Claude Opus 5.5, scoring 77.9% on DeepSWE and a 15% hallucination rate on AA-Omniscience versus Astra's 51%. Pricing is $4/$20 per 1M tokens at launch, but access stays limited to government users and trusted cyber defenders.",
-      "title": "[AINews] Gemini 4 Argon: GDM’s answer to Astra/Fable, with 1M output",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://www.latent.space/p/ainews-gemini-4-argon-gdms-answer",
-      "why": "Real benchmark and pricing numbers, but the model itself remains access-gated to a narrow group."
     }
   ],
   "meta": {
-    "last_run": "2026-11-30T05:06:20Z",
-    "new_items": 1,
-    "run_date": "2026-11-30",
-    "total_items": 282,
+    "last_run": "2026-12-01T05:12:11Z",
+    "new_items": 14,
+    "run_date": "2026-12-01",
+    "total_items": 288,
     "window_days": 60
   }
 }
