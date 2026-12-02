@@ -1,6 +1,169 @@
 {
   "items": [
     {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-02",
+      "id": "43877257e4a7774be2268c21b8aa880c044f6f7d",
+      "published": "2026-12-02",
+      "score": 78,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Amazon's first open-weights model: 1.1T total/55B active MoE, 1M context, scoring 38 on the Artificial Analysis Index (ahead of Inkling 2 Small, behind Kimi K3.1 Pro) and 74.2% on DeepSWE, ahead of Opus 5.5 and GPT-6 Astra.",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
+      "why": "A real open-weights model release with concrete benchmark and pricing numbers to check."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-02",
+      "id": "05fede586002b9da5677a9a25a5e593a237cef47",
+      "published": "2026-12-01",
+      "score": 88,
+      "source": "Semantic Kernel Blog",
+      "source_url": "https://devblogs.microsoft.com/semantic-kernel/",
+      "summary": "Explains the GA durable extension for Microsoft Agent Framework through five decisions: state/history separation with permanent completion receipts, sealed history ownership that throws on mismatch, byte-budgeted eviction, filter-based zero-downtime v1-to-v2 upgrades, and a DTS dashboard that exposes the raw entity envelope.",
+      "title": "Engineering Durable AI Agents for Production: Design Decisions Behind the GA Release of the Durable Extension for Microsoft Agent Framework",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://devblogs.microsoft.com/agent-framework/engineering-durable-ai-agents-for-production-design-decisions-behind-ga",
+      "why": "Precise migration and state-management guidance for running durable agents in production."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-02",
+      "id": "33b211b9deed5e3392bc781e9e5babab295e90ef",
+      "published": "2026-12-01",
+      "score": 85,
+      "source": "The Pragmatic Engineer",
+      "source_url": "https://newsletter.pragmaticengineer.com/",
+      "summary": "Profiles seven decisions behind Ramp's AI-native engineering culture: an in-house model router that cut AI spend 30%, a public multiplayer coding agent at 99% adoption, and automated fixes for CI and production failures.",
+      "title": "Inside Ramp's AI Transformation",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "why": "Named, numbered decisions and their measured results from a real engineering org."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-02",
+      "id": "eae6e16c29514546d3d0efe32e343fe66df2dd6f",
+      "published": "2026-12-01",
+      "score": 84,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Walks through the same invoice-reconciliation logic run three ways in Microsoft Foundry: a default prompt agent, the Copilot harness managing a six-PDF batch, and a hosted agent that checkpoints retries and only commits once validation passes.",
+      "title": "One Invoice Workflow, Three Ways to Run It in Microsoft Foundry",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/one-invoice-workflow-three-ways-to-run-it-in-microsoft-foundry/ba-p/4576431",
+      "why": "A genuine decision framework and working sample repo for picking an agent runtime."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-02",
+      "id": "5f7321d3fcf7f798926d802d1e4573e40b6fd391",
+      "published": "2026-12-01",
+      "score": 84,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Introduces Decision 1.1, a calibrated decision model with choice/score/noul primitives that replaces LLMs for bounded routing and scoring: 55% faster median latency, up to 200x cheaper at scale, and accuracy up from 76.8 to 78.8 on a 102-benchmark index.",
+      "title": "Designing Systems with Microsoft Decision 1.1 in Microsoft Foundry",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/designing-systems-with-microsoft-decision-1-1-in-microsoft/ba-p/4570228",
+      "why": "Concrete latency, cost and accuracy numbers for swapping LLM calls with a decision model."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-02",
+      "id": "ec551e2fe6c7e8c2ab860d1ef3f04603c1237436",
+      "published": "2026-12-01",
+      "score": 78,
+      "source": ".NET Blog",
+      "source_url": "https://devblogs.microsoft.com/dotnet/",
+      "summary": "Shows a hosted .NET agent that calls Microsoft-Decision-1.1 directly for ticket routing, with a typed RoutingDecision result, a 64KiB input guard, managed-identity auth in Foundry, and an azd deploy/invoke flow.",
+      "title": "Build a .NET decision agent with Microsoft Agent Framework and Foundry",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry",
+      "why": "A concrete, typed, non-conversational agent pattern with a full deployment path."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-02",
+      "id": "bf9187e9d8ad87aa7825c970bced4edd4faba5bd",
+      "published": "2026-12-01",
+      "score": 76,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Step-by-step setup for routing Claude Code through a Microsoft Foundry endpoint via Azure Entra ID, including the exact environment variables, an error-code troubleshooting table, and an explicit warning that sign-in success doesn't guarantee authorization.",
+      "title": "Claude Code Meets Microsoft Foundry: From Terminal to Your First AI-Assisted Coding Session",
+      "topics": [
+        "azure",
+        "claude-code"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461",
+      "why": "Concrete, reusable setup and troubleshooting steps for Claude Code on Azure identity."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-02",
+      "id": "8b8a419f005fcc4b44708d3725624253521ff782",
+      "published": "2026-12-01",
+      "score": 62,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Show notes for a DeepMind interview on building Gemini 4 for engineering work: model-selection guidance, evaluation beyond patch correctness, long-horizon agent behaviour, and TPU co-design. The full technical detail is only in the linked transcript or video.",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "topics": [
+        "research"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+      "why": "Chapter list suggests real substance, but the transcript itself was not reachable."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-02",
+      "id": "18d78ebd7362236cbfb8eba1871d4228fbeecc4a",
+      "published": "2026-12-01",
+      "score": 62,
+      "source": "Latent Space Podcast",
+      "source_url": "https://www.latent.space/podcast",
+      "summary": "Show notes for a DeepMind interview on building Gemini 4 for engineering work: model-selection guidance, evaluation beyond patch correctness, long-horizon agent behaviour, and TPU co-design. The full technical detail is only in the linked transcript or video.",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "topics": [
+        "research"
+      ],
+      "type": "podcast",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero",
+      "why": "Chapter list suggests real substance, but the transcript itself was not reachable."
+    },
+    {
       "deepened": false,
       "depth": "deep-dive",
       "first_seen": "2026-12-01",
@@ -5185,180 +5348,12 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps",
       "why": "Names a concrete safety pattern agentic systems should adopt by default."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-03",
-      "id": "1e235c00de7a0775c88f34f7e680ff6c0d0ada94",
-      "published": "2026-10-02",
-      "score": 90,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "2,040 measurements isolate which optimizations actually cut Foundry latency: concurrent document processing cut latency 56.8%, trimming tools from 20 to five cut 16.8%, and prompt caching helped 14.9-23.6%. Combined with Priority Processing, text got 41% faster and images 49.6% faster, with rigorous paired-control methodology.",
-      "title": "How to make AI responses faster on Microsoft Foundry: lessons from 2,040 measurements",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/how-to-make-ai-responses-faster-on-microsoft-foundry-lessons/ba-p/4560073",
-      "why": "Rare real measurement study isolating which latency optimizations on Foundry actually matter."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-03",
-      "id": "f70039bd83618ee989e145cfd1c77eadf9b3d8dc",
-      "published": "2026-10-02",
-      "score": 85,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Sending shared trajectory context once and scoring several evaluation criteria in one composite LLM-judge call cut model calls 5-6x, input tokens 61-71% and wall time 36-46% on 100-row samples, with quality holding steady across dimensions. Proposed as the cost-efficient default, with per-criterion evaluation kept for sensitive workloads.",
-      "title": "Evaluate More, Spend Less: Batching Microsoft Foundry Evaluators for Efficient Evaluation",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/evaluate-more-spend-less-batching-microsoft-foundry-evaluators/ba-p/4560841",
-      "why": "Concrete numbers showing composite LLM-judge evaluation beats per-criterion calls on cost."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-03",
-      "id": "5d764b6a72ee2a3ea11fd104a51a0f936120fdeb",
-      "published": "2026-10-02",
-      "score": 82,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Foundry's new Insights feature turns recurring agent-trace patterns into reviewable findings, evaluated three ways: trace precision/recall against six public benchmarks (37.8-99.7%), an eight-dimension LLM-judge rubric (mean 2.84-3.88), and injected-defect end-to-end tests (10 of 11 caught, zero false positives). Honest about its weakest dimension: fix specificity.",
-      "title": "Beyond the Trace: The Science of Insight Quality",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/beyond-the-trace-the-science-of-insight-quality/ba-p/4559981",
-      "why": "Rigorous, honestly-scored benchmarking of an agent-observability feature, not just a feature announcement."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-02",
-      "id": "d1b287482ae91f9f3bcb19aafc792754f35ebc05",
-      "published": "2026-10-02",
-      "score": 82,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "MIT's Alex Zhang explains recursive language models: harnesses that offload context to a filesystem and call subagents as functions, keeping each call locally in-distribution for better compositional generalization. He cites OpenAI's 10,000-agent Navier-Stokes swarm (130B tokens, ~$40M compute, up to 95% wasted exploration) as a concrete cost case.",
-      "title": "Academia is for Ambition — Alex Zhang, MIT",
-      "topics": [
-        "research",
-        "engineering",
-        "claude-code"
-      ],
-      "type": "podcast",
-      "url": "https://www.latent.space/p/rlm",
-      "why": "A concrete harness-design argument with a real swarm-cost example, not just a vague conversation."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-03",
-      "id": "d81483cb0de808760f643b83021e406f33ae9456",
-      "published": "2026-10-02",
-      "score": 80,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Airbnb's Everest context graph let a team ship a new service in six weeks instead of nine months, and the company now runs 10+ specialized production models chosen on a cost-latency-quality curve. Results: 60% AI-authored code, ~50% of support tickets resolved by AI, 80% more features shipped.",
-      "title": "Inside-Out AI: Rebuilding Airbnb Behind the Scenes and Across the Guest Experience",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.latent.space/p/airbnb",
-      "why": "Concrete numbers and architecture behind Airbnb's AI-driven engineering and support overhaul."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-03",
-      "id": "87a7234dae36c1fa437c0bde63b5af1d6bd26437",
-      "published": "2026-10-02",
-      "score": 70,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Kroah-Hartman shows mean-time-to-exploit falling from 63 days (2018) to negative days by 2026, breaking the old discover-disclose-patch cycle, while LLM-generated security reports are still wrong about 25% of the time. Argues for turning the same LLM tooling against the attackers' own advantage.",
-      "title": "Greg Kroah-Hartman – Security in the LLM Age [video]",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.youtube.com/watch?v=NnV_cWeoo5Q",
-      "why": "Hard numbers on how LLMs reshaped the exploit timeline and the kernel security process."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-03",
-      "id": "22b95dcb283e6437e0afc795517eafcc04d183fa",
-      "published": "2026-10-02",
-      "score": 68,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Pi 1.0 ships native MCP support and deferred tool loading; Pi Durable is a TypeScript rewrite that checkpoints every agent step for crash recovery, hot-swapping and multiplayer state sync. A real architectural shift toward production-grade agent reliability.",
-      "title": "[AINews] Pi 1.0, Pi Durable, and AIE NYC",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.latent.space/p/ainews-pi-10-pi-durable-and-aie-nyc",
-      "why": "A minimalist agent harness goes stable with a crash-resilient, production-grade TypeScript rewrite."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-03",
-      "id": "c307e472255122289e51da312986e21ff5dd86ab",
-      "published": "2026-10-02",
-      "score": 68,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Redis creator antirez's ds4 runs frontier open models like DeepSeek V4 locally via 2-bit quantization of routed experts and an SSD-backed persistent KV cache, hitting 790 tokens/s prefill on an M5 Max. Narrow by design: each supported model is validated against official outputs rather than aiming for universal compatibility.",
-      "title": "From the creator of Redis; run LLM locally with ds4",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://dwarfstar.sh/",
-      "why": "A known engineer's narrowly-scoped, carefully validated local inference engine with real throughput numbers."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-03",
-      "id": "8e206c4d9ed6ea5b326e3f64cf71247a89bf9979",
-      "published": "2026-10-02",
-      "score": 68,
-      "source": "OpenAI",
-      "source_url": "https://openai.com/news/",
-      "summary": "OpenAI's builder guide shows GPT-5.6 at low reasoning effort beating GPT-5.5 at high reasoning, letting startups cut cost while improving accuracy, plus guidance on model selection and tool orchestration. Practical, numbers-backed guidance rather than a pure feature list.",
-      "title": "A model guide for the GPT-6 family",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "why": "Concrete reasoning-effort and model-selection tradeoffs startups can actually apply."
     }
   ],
   "meta": {
-    "last_run": "2026-12-01T05:12:11Z",
-    "new_items": 14,
-    "run_date": "2026-12-01",
+    "last_run": "2026-12-02T05:09:16Z",
+    "new_items": 9,
+    "run_date": "2026-12-02",
     "total_items": 288,
     "window_days": 60
   }
