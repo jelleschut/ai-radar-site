@@ -3,6 +3,63 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-03",
+      "id": "1d63f4ecfbbf1c0c6b0c2e097e1e516a2ceb7e5a",
+      "published": "2026-12-02",
+      "score": 90,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Swapping to Microsoft-Decision-1.1 lifted a CPG agent's intent-routing accuracy from 88.7% to 99.4% and cut unsafe allows from 12 to 2 across 435 frozen test cases, fixing 71 wrong decisions with zero regressions. The post gives a seven-step checklist for safely upgrading a production decision model.",
+      "title": "Same harness, new model: how Microsoft-Decision-1.1 improved our agent’s decisions",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/same-harness-new-model-how-microsoft-decision-1-1-improved-our/ba-p/4577926",
+      "why": "A real model-upgrade evaluation with before/after numbers and a reusable checklist."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-03",
+      "id": "4c4389973af6c5c98a011b2b1b175ae544db1b6b",
+      "published": "2026-12-02",
+      "score": 85,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "A Foundry prototype for India's ghost-vehicle tolling problem pairs a vision model with a deterministic matching rule, cutting wrong matches from 1,034 to 38 of 7,039 simulated cases. On a harder 30-case sample the model got only 6 of 8 right, so the author treats it as a second opinion, not a standalone judge.",
+      "title": "Chasing India's Highway Ghost Cars with AI",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/chasing-india-s-highway-ghost-cars-with-ai/ba-p/4576303",
+      "why": "A rigorously measured prototype with honest results on where the AI falls short."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-03",
+      "id": "b638bed4a1ef7d6bef54620c99196a683db50763",
+      "published": "2026-12-02",
+      "score": 85,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Agent Optimizer in Microsoft Foundry evaluates a baseline agent, proposes alternative instructions or tool descriptions, and scores candidates against the same criteria via the portal or the azd CLI. A worked example raised holdout pass rate from 2 of 6 to 5 of 6 cases with the prompt changed and the model held fixed.",
+      "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/ba-p/4576836",
+      "why": "A concrete evaluation workflow with real before/after numbers on a held-out set."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-02",
       "id": "43877257e4a7774be2268c21b8aa880c044f6f7d",
       "published": "2026-12-02",
@@ -17,6 +74,25 @@
       "type": "article",
       "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky",
       "why": "A real open-weights model release with concrete benchmark and pricing numbers to check."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-03",
+      "id": "408e34ea7e7f5a658ee05069eb784cba1b707817",
+      "published": "2026-12-02",
+      "score": 64,
+      "source": "The Pragmatic Engineer",
+      "source_url": "https://newsletter.pragmaticengineer.com/",
+      "summary": "Ramp's CTO and Head of Applied AI describe Inspect, their in-house coding-agent harness that handles most new PRs, plus automated AI code review with human-escalation rules. They also explain why they've largely stopped fine-tuning and how automatic off-peak flex pricing roughly halves token cost.",
+      "title": "How Ramp builds with AI",
+      "topics": [
+        "engineering",
+        "claude-code"
+      ],
+      "type": "podcast",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "why": "Real engineering practices and numbers, though the page defers architecture detail to a linked deep dive."
     },
     {
       "deepened": true,
@@ -5292,69 +5368,13 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Oct/4/qwen38-addition-in-words",
       "why": "A rigorous, reproducible benchmark with real numbers on a concrete model capability limit."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-04",
-      "id": "2ad697ead091eb32ce981a5d26407e1c83d48293",
-      "published": "2026-10-03",
-      "score": 82,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Argues RAG-based agent memory is the wrong fix for forgetfulness, since similarity retrieval loses context and goes stale as code changes. Proposes living, auditable markdown documentation that agents consult and update instead of recalling snippets.",
-      "title": "Agents don't need memory, they need documentation",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://liao.gg/blog/agents-dont-need-memory",
-      "why": "A concrete pattern-vs-anti-pattern case for replacing agent memory with documentation."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-05",
-      "id": "9a14422b82b9b3e36471621a13f3a8cf078c55c6",
-      "published": "2026-10-03",
-      "score": 78,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Kolibri is a 78B-parameter MoE model (3.46B active per token) trained on 24T tokens with a German-optimized tokenizer, 1M-token context, and on-prem deployment for data sovereignty. Benchmarks show strong German reasoning and hallucination calibration but weaker multi-turn tool use and coding agent performance.",
-      "title": "Aleph Alpha Kolibri: How the sovereign German LLM works",
-      "topics": [
-        "research",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://tej.as/blog/aleph-alpha-kolibri",
-      "why": "Concrete architecture, training and benchmark numbers for a deployable MoE model, including its real weaknesses."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-04",
-      "id": "3ba89625595d441660969d2fe678f22c0efbe6fa",
-      "published": "2026-10-03",
-      "score": 75,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Argues pay-by-usage APIs need default hard spending caps, not soft warnings, as coding agents make runaway overnight costs easy to trigger. Cites AWS's and Google Cloud's new spend-limit features as early validation.",
-      "title": "We're going to need default hard budget caps on pretty much everything",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/3/default-hard-budget-caps",
-      "why": "Names a concrete safety pattern agentic systems should adopt by default."
     }
   ],
   "meta": {
-    "last_run": "2026-12-02T05:09:16Z",
-    "new_items": 9,
-    "run_date": "2026-12-02",
-    "total_items": 288,
+    "last_run": "2026-12-03T05:08:43Z",
+    "new_items": 4,
+    "run_date": "2026-12-03",
+    "total_items": 289,
     "window_days": 60
   }
 }
