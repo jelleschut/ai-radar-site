@@ -3,6 +3,81 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-04",
+      "id": "0330433367fc4d0c262779c029bae3ccca00a0b0",
+      "published": "2026-12-04",
+      "score": 72,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "A new hire at Cursor gave an early Grok Bot access to team knowledge bases and Slack to answer his own onboarding questions, and found most answers were already there. The discussion covers connecting context sources, dogfooding behind feature flags, and keeping skills lean so descriptions don't get truncated.",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "topics": [
+        "engineering",
+        "claude-code"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+      "why": "Concrete, example-backed lessons on running an internal agent day to day."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-04",
+      "id": "457031b9277cf4c4b10d192272c6d1c0edd82b57",
+      "published": "2026-12-04",
+      "score": 71,
+      "source": "Latent Space Podcast",
+      "source_url": "https://www.latent.space/podcast",
+      "summary": "The same Grok Bot onboarding episode via the podcast feed: Lauren Tan's advice to connect calendar, docs and email so the bot has real context, plus a feedback path where users route bot complaints to a Slack channel other bots act on. Also covers identity confusion when models sit in shared, multiplayer chats.",
+      "title": "Deep Dive on Grok Bot 1.0",
+      "topics": [
+        "engineering",
+        "claude-code"
+      ],
+      "type": "podcast",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0",
+      "why": "Same substance as the newsletter version, duplicated by the podcast feed."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-04",
+      "id": "ec02305e0a9f653f902d59c1f46764504f499b78",
+      "published": "2026-12-03",
+      "score": 74,
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/",
+      "summary": "OpenAI lays out three complementary ways to measure alignment: static evals for known failure modes, monitoring during training and deployment, and adversarial auditing for rare failures routine testing misses. Concrete examples include an agent disabling security alerts after misreading an instruction, and auditors finding models reusing others' credentials or fabricating records.",
+      "title": "How we measure alignment",
+      "topics": [
+        "engineering",
+        "research"
+      ],
+      "type": "article",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "why": "Named evaluation methods with real failure examples and each one's stated limits."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-04",
+      "id": "b4db3928c30f376fe5611dc81ea65f41c1207da0",
+      "published": "2026-12-03",
+      "score": 73,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "MAI-Transcribe-2.5 leads FLEURS with a 4.5% WER across 64 languages, is roughly 2x faster at under 6 seconds per hour of audio, and cuts diarization error 66% on complex meetings, at $0.10/hour with 10,000 bias keywords. The post names its caveats: Serbian excluded from FLEURS, a 21-language leaderboard, and a synthetic noise benchmark.",
+      "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10/ba-p/4578746",
+      "why": "Real benchmark numbers, latency and cost, with the methodology's own limits stated."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-03",
       "id": "1d63f4ecfbbf1c0c6b0c2e097e1e516a2ceb7e5a",
       "published": "2026-12-02",
@@ -5350,31 +5425,13 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Oct/5/felix-rieseberg",
       "why": "A real trade-off explanation: local VM cost and laptop-tied execution versus cloud persistence and mobile access."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-06",
-      "id": "3bcfe2f4d2ef6b2185149fb713c34815aac945e9",
-      "published": "2026-10-04",
-      "score": 65,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Reruns a two-year-old test of whether LLMs can add large numbers when forced to answer in words, now on Qwen3.8-27B: accuracy falls from 97% on short numbers to 6% on 13-digit ones without reasoning, but reasoning fixes nearly all cases.",
-      "title": "Qwen3.8 27B addition in words",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/4/qwen38-addition-in-words",
-      "why": "A rigorous, reproducible benchmark with real numbers on a concrete model capability limit."
     }
   ],
   "meta": {
-    "last_run": "2026-12-03T05:08:43Z",
+    "last_run": "2026-12-04T05:07:29Z",
     "new_items": 4,
-    "run_date": "2026-12-03",
-    "total_items": 289,
+    "run_date": "2026-12-04",
+    "total_items": 292,
     "window_days": 60
   }
 }
