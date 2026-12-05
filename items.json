@@ -41,6 +41,63 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-05",
+      "id": "5bdc46f36c4abc0898377eeeca6020cb62975895",
+      "published": "2026-12-04",
+      "score": 66,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Artificial Analysis explains its v5 leaderboard redesign: 60% of the weight now comes from evaluations with private test sets, split evenly across coding, science, knowledge work and general capability. It also covers harness effects on scores, cost-per-task framing for agentic benchmarks like AA-Briefcase, and a new open-source router, Tokedex.",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "topics": [
+        "research",
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "why": "Real benchmark-methodology detail, private test weighting and cost-aware agentic evals, not a leaderboard screenshot."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-05",
+      "id": "1ee6e3648fb221c1be9630c2b5f49302dc1b34ed",
+      "published": "2026-12-04",
+      "score": 66,
+      "source": "Latent Space Podcast",
+      "source_url": "https://www.latent.space/podcast",
+      "summary": "Artificial Analysis explains its v5 leaderboard redesign: 60% of the weight now comes from evaluations with private test sets, split evenly across coding, science, knowledge work and general capability. It also covers harness effects on scores, cost-per-task framing for agentic benchmarks like AA-Briefcase, and a new open-source router, Tokedex.",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "topics": [
+        "research",
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "why": "Real benchmark-methodology detail, private test weighting and cost-aware agentic evals, not a leaderboard screenshot."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-05",
+      "id": "d1c6a698a4787a7fb61cc7669b1f43baead9f217",
+      "published": "2026-12-04",
+      "score": 64,
+      "source": "Latent Space Podcast",
+      "source_url": "https://www.latent.space/podcast",
+      "summary": "A new hire at Cursor/SpaceXSI connected an early agent (Grok Bot) to internal knowledge bases to answer onboarding questions instead of interrupting coworkers, covering most routine Slack-searchable queries. Failure modes named: weak cross-app search, poor identity handling in group chats, and context crowded out by too many connected skills.",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "topics": [
+        "claude-code",
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
+      "why": "Concrete agent limits found in practice: cross-app search, identity, and context crowding."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-04",
       "id": "ec02305e0a9f653f902d59c1f46764504f499b78",
       "published": "2026-12-03",
@@ -5239,199 +5296,13 @@
       "type": "article",
       "url": "https://learn.microsoft.com/azure/architecture/solution-ideas/articles/data-streaming-scenario",
       "why": "A concrete multi-service reference pipeline for real-time sensor data at scale."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "2aa0a5e5ddc5abd73203549b1310aa97c82e6e30",
-      "published": "2026-10-05",
-      "score": 85,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Azure Architecture Center proposes Agentic Behavior Engineering: versioned 'behavior contracts' define what an agent must and must not do, a scenario library turns contracts into testable cases, and replay reruns inference against recorded tool and API responses to catch behavioral drift from model, prompt or data changes.",
-      "title": "Agentic behavior engineering",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/guide/agentic-behavior-engineering",
-      "why": "A concrete, named methodology and vocabulary for testing and governing enterprise agent behavior."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-06",
-      "id": "6731be75d3a1e6b4e9cb7d5c7c95c9fff553cb3a",
-      "published": "2026-10-05",
-      "score": 80,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Compares native speech-to-speech and cascaded voice-agent architectures in Foundry Agent Service, assigns responsibilities (Microsoft manages the runtime and turn detection; the customer owns auth and incident response), and measures end-to-end latency across six configurations from 300 real calls.",
-      "title": "Voice agents in Foundry Agent Service: architecture, trust boundaries, and real-audio latency",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/voice-agents-in-foundry-agent-service-architecture-trust/ba-p/4560813",
-      "why": "Real architecture comparison and measured latency numbers, not a feature announcement."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-09",
-      "id": "ec9915c4fbdd328c884dba2e7d30a23ee328f548",
-      "published": "2026-10-05",
-      "score": 80,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Claude Opus 5.5 agents ran DFT simulations to propose two room-temperature antiferromagnetic semiconductor candidates, one newly designed and one matching a compound first synthesized in 1999, with code shared and clear unverified-experimentally caveats.",
-      "title": "Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates",
-      "topics": [
-        "research",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.vals.ai/blogs/room-temperature-magnetic-semiconductors",
-      "why": "A concrete, reproducible agentic-science result with real numbers and honestly stated limits."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-06",
-      "id": "12a7f4ee280e8b7fa962fc0868224c43984f421f",
-      "published": "2026-10-05",
-      "score": 80,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Explains how to pull retrieval signals buried in natural language, such as field names, metadata values and scoring rules, back out with LLMs for increasingly agentic search.",
-      "title": "From User inputs to Retrieval optimization: Making Retrieval Smarter with LLMs",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/from-user-inputs-to-retrieval-optimization-making-retrieval/ba-p/4561293",
-      "why": "A concrete retrieval technique for Azure AI Search, not a product pitch."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-06",
-      "id": "5ba0368126f29c3526ee42480e1d1e0bb1d5f026",
-      "published": "2026-10-05",
-      "score": 78,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Walks through how BNY balances agent autonomy against regulatory control at enterprise scale, covering runtime hosting, network isolation and the Agent Harness stack.",
-      "title": "Banking Challenges with AI and Agents",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/banking-challenges-with-ai-and-agents/ba-p/4560463",
-      "why": "Real architectural trade-offs for running AI agents under regulatory constraints."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-06",
-      "id": "b72246d4bedb007395ddff8820fa78656f06a18d",
-      "published": "2026-10-05",
-      "score": 75,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Argues from architecture-review experience that running agents on an existing managed Kubernetes cluster, while sensible at first, often stops being enough once an agentic app reaches production.",
-      "title": "Your Agents Need More Than a Place to Run",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/your-agents-need-more-than-a-place-to-run/ba-p/4561565",
-      "why": "A decision record about where agents should actually run, not a feature pitch."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "becac22199763fab58a9d586eedf494f83ed3537",
-      "published": "2026-10-05",
-      "score": 72,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Azure Architecture Center's cache-aside reference details read and write flows between App Service, Azure Managed Redis and PostgreSQL, including TTL and cache-key design, the write-then-invalidate race condition, and a durable-outbox pattern for invalidations that must survive a process crash. It also covers private endpoints, Entra authentication and cost levers like eviction policy and hit-ratio tracking.",
-      "title": "Cache-aside caching using Azure Managed Redis and Azure Database for PostgreSQL",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/databases/architecture/cache-aside-azure-managed-redis-postgresql",
-      "why": "Unusually thorough treatment of a common pattern's real failure modes, not just the happy path."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-06",
-      "id": "2a01f0d16ca8636e2efa1fd8cf08af703bb3b6c2",
-      "published": "2026-10-05",
-      "score": 68,
-      "source": "Import AI",
-      "source_url": "https://importai.substack.com/",
-      "summary": "Reports that a 4-agent swarm needs about double the tokens for half the wall-clock time but hits diminishing returns at scale, describes DeepMind's SynthID watermarking for synthetic biology, and lays out a market-based scheme for licensing AI-generated science proposals.",
-      "title": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://importai.substack.com/p/import-ai-475-swarm-scaling-google",
-      "why": "A roundup with real numbers on swarm scaling and a concrete biology-watermarking mechanism, not just commentary."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "bf7c96173f29dc10b832e4cddc3277d1b60343cf",
-      "published": "2026-10-05",
-      "score": 68,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Azure Architecture Center's decision guide groups Azure AI services into categories, including agents, RAG (Azure AI Search, Foundry IQ, Cosmos DB, Managed Redis vector search), language, speech, image/video, governance and local inference, to help pick the right service per use case.",
-      "title": "Choose an Azure AI technology",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/data-guide/technology-choices/ai-services",
-      "why": "A current, concrete map of which Azure AI service fits which job."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-06",
-      "id": "cbee4f83437993a6e84fad6a308299abb5c45f19",
-      "published": "2026-10-05",
-      "score": 65,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Felix Rieseberg explains why Cowork moved both model inference and its VM to the cloud, giving each session an isolated sandbox and routing only device-level actions through the local desktop app.",
-      "title": "Quoting Felix Rieseberg",
-      "topics": [
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/5/felix-rieseberg",
-      "why": "A real trade-off explanation: local VM cost and laptop-tied execution versus cloud persistence and mobile access."
     }
   ],
   "meta": {
-    "last_run": "2026-12-04T05:07:29Z",
-    "new_items": 4,
-    "run_date": "2026-12-04",
-    "total_items": 292,
+    "last_run": "2026-12-05T05:07:11Z",
+    "new_items": 3,
+    "run_date": "2026-12-05",
+    "total_items": 285,
     "window_days": 60
   }
 }
