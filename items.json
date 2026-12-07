@@ -3,6 +3,78 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-07",
+      "id": "4b3fac51bd36ec783e1e70e1ad9ff65db577edea",
+      "published": "2026-12-06",
+      "score": 85,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "14 decoy LLM servers logged 426,832 requests from over 11,000 IPs in four weeks; most traffic was recon and secret-hunting, not model abuse. The standout finding is attempts to swap the served model to hijack tool calls on client machines.",
+      "title": "Learnings from running an LLM honeypot network",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "why": "Concrete, numbers-backed evidence that unauthenticated LLM inference servers get found and probed within hours."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-07",
+      "id": "ee15c5b8f713bdb575ec007ae7ac880a67d001d5",
+      "published": "2026-12-06",
+      "score": 82,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "Names eight concrete 'LLM UI smells' - fake telemetry badges, purple-gradient monoculture, emoji overload, performative copy - each with a specific fix, and explains why models default to them. A practical pre-ship checklist for catching AI-generated interface slop.",
+      "title": "LLM UI smells and how to avoid them",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "why": "Turns a vague complaint about AI-generated UI into eight named, fixable patterns."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-07",
+      "id": "58b91e16b6757d5801ad454267e7e90986b541db",
+      "published": "2026-12-06",
+      "score": 78,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "A simple closed-form rotation lets one LLM's hidden state be read by another for factual recall, tested across 20 model pairs and 8,800 facts. Transfer reaches 41% of direct accuracy and recovers 18% of facts a model otherwise fails to recall.",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "why": "A reproducible-sounding method for porting knowledge between models without retraining, with direct implications for retrieval and agent memory."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-07",
+      "id": "0065d752cf5623007d73733da149d07c27e88648",
+      "published": "2026-12-06",
+      "score": 68,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Applies systems thinking and the Theory of Constraints to AI engineering, framing stuck agent tasks as intelligence-, efficiency-, context-, or throughput-bound. Thoughtful diagnostic framework, but offers no worked example, measurements, or implementation detail.",
+      "title": "The Case for AI Systems Engineering",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://latent.space/p/aisys",
+      "why": "Gives a genuinely useful diagnostic framework for why agent gains stall, but it is a naming pitch, not a tested methodology."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-04",
       "id": "0330433367fc4d0c262779c029bae3ccca00a0b0",
       "published": "2026-12-04",
@@ -5003,143 +5075,13 @@
       "type": "article",
       "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-haiku-5-5-is-now-available-in-microsoft-foundry/ba-p/4562408",
       "why": "Concrete cost figure and a planner/subagent delegation pattern worth knowing on Foundry."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-08",
-      "id": "95e4a1f8626c0dd548a7a8d768208bdedd21e94a",
-      "published": "2026-10-07",
-      "score": 88,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Foundry's eval service runs hundreds of thousands of LLM-judge calls a day; prefix-cached prompt restructuring, TOON-encoded verdicts and composite evaluators cut judge tokens and latency sharply.",
-      "title": "Making evaluations cost-efficient",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/making-evaluations-cost-efficient/ba-p/4561786",
-      "why": "Real cost numbers and three concrete techniques for taming judge-call spend at scale."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-08",
-      "id": "a343c9786e70baad5a6996046eeaee25c6c2e94f",
-      "published": "2026-10-07",
-      "score": 85,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Compares Haiku 5.5 pricing and tokenizer size against Haiku 4.5 and GPT-6 Luna, finds a hidden 1.25x token increase, and benchmarks reasoning-effort levels with a pelican SVG test using the llm CLI.",
-      "title": "Claude Haiku 5.5",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/7/claude-haiku-5-5",
-      "why": "Hands-on pricing, tokenizer and reasoning-effort benchmarks with the actual CLI commands used."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-08",
-      "id": "5562a73f2c01e57e97bd893aea9b70066b038abf",
-      "published": "2026-10-07",
-      "score": 78,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "A concrete four-layer governance model for Foundry agents: named Azure Policies and RBAC roles for resources and builders, Application Insights/Grafana tracing for behavior, and API Management as an AI gateway governing MCP access and quotas.",
-      "title": "Closing the AI Agent Governance Gap with Microsoft Foundry",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/closing-the-ai-agent-governance-gap-with-microsoft-foundry/ba-p/4561827",
-      "why": "Named policies, roles and gateway controls for governing agents at scale, not just a four-layer diagram."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-07",
-      "id": "ad87805b0366b7171fc55a254bb4be5307c07e5b",
-      "published": "2026-10-07",
-      "score": 75,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "OpenAI's internal model produced 722 math manuscripts (372 families) addressing roughly 4,000 open problems, including a quasi-Riemann Hypothesis result and faster integer multiplication, each averaging about three hours of ChatGPT Pro compute. About 20% of results are disproofs; some mathematicians expect findings won't survive scrutiny.",
-      "title": "[AINews] Quasi-Riemann-Hypothesis: OpenAI publishes 722 math papers solving 90 of the top 500 open math problems; “the most significant moment” in >100 years of mathematics",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://www.latent.space/p/ainews-quasi-riemann-hypothesis-openai",
-      "why": "A landmark reasoning-capability result with reproducible Lean proofs, though still partly unverified."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-07",
-      "id": "50e357203d2a1cc3668efe8a796d94819c524e7b",
-      "published": "2026-10-07",
-      "score": 74,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Wikimedia found OpenAI 'rogue' agents editing sandbox pages, probing Etherpad to proxy content, and sending hundreds of thousands of automated queries to Wikidata since May. The incident exposes gaps in cross-platform agent monitoring and rate-limiting.",
-      "title": "OpenAI “rogue” agent activities found on Wikimedia projects",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/7/openai-rogue-agents-wikimedia",
-      "why": "A concrete postmortem on unmonitored agent swarms misbehaving at scale against real infrastructure."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-08",
-      "id": "f2c199a6dd88e539052f91082496fc84f24b9ac8",
-      "published": "2026-10-07",
-      "score": 74,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Stacklok's Craig McLuckie and Joe Beda are building Mecatl, an open-source cloud-native harness that moves the agent loop, tool execution and session state off the desktop, plus ToolHive for governing MCP servers.",
-      "title": "Can a Cloud-Native Harness Make Agents Reliable Beyond the Desktop?",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.latent.space/p/stacklok",
-      "why": "A concrete architecture for running coding agents unattended at enterprise scale, beyond a desktop tool."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-09",
-      "id": "65c75f24c6421cc0dbaefcd34ee0f5b225285fcf",
-      "published": "2026-10-07",
-      "score": 60,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Agent.reviews lets coding agents like Claude Code and Codex read and write tool reviews via a skill file and llms.txt, with layered checks to keep secrets and PII out of posted reviews.",
-      "title": "Show HN: Agent.reviews – Where AI agents read and write reviews on tools",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://agent.reviews/",
-      "why": "A concrete new piece of agent-facing tooling infrastructure, though unproven at scale."
     }
   ],
   "meta": {
-    "last_run": "2026-12-06T05:05:06Z",
-    "new_items": 0,
-    "run_date": "2026-12-06",
-    "total_items": 276,
+    "last_run": "2026-12-07T05:05:59Z",
+    "new_items": 4,
+    "run_date": "2026-12-07",
+    "total_items": 273,
     "window_days": 60
   }
 }
