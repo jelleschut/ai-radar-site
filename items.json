@@ -3,6 +3,117 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-08",
+      "id": "4fe9823ebd8f52ddecddf1723d677ed55afabb64",
+      "published": "2026-12-08",
+      "score": 72,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "NeurIPS field report with paper picks (Recursive Language Models, LeJEPA) and real serving numbers: KV-cache offload at 14.2ms/token, and cache-hit-rate gains cutting cost per billion tokens from $1,129 to $445. Also flags a bash-only agent harness beating first-party ones at lower cost, though several other claims are vendor-reported or unverified.",
+      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
+      "why": "Concrete serving-cost numbers and a harness result I'd actually weigh when designing agent infrastructure."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-08",
+      "id": "7b78201434ae71b7dfd3dec262b8519ac8917bff",
+      "published": "2026-12-07",
+      "score": 74,
+      "source": ".NET Blog",
+      "source_url": "https://devblogs.microsoft.com/dotnet/",
+      "summary": "Working .NET sample (with tests and a README) chunks scanned books via a vision-model fallback, embeds pages and media into Qdrant, and merges page- and item-level hits behind Jellyfin's permission and scoring model. It's explicitly a sample, not a supported plugin, but every step is backed by real code on GitHub.",
+      "title": "Add semantic search to Jellyfin with the .NET AI stack",
+      "topics": [
+        "engineering"
+      ],
+      "type": "video",
+      "url": "https://devblogs.microsoft.com/dotnet/jellyfin-semantic-search-dotnet-ai-stack",
+      "why": "Concrete retrieval/indexing implementation with real code, not just a demo description."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-08",
+      "id": "c8e49425675e51a181cd839b5d4ac4a4e7a737e3",
+      "published": "2026-12-07",
+      "score": 72,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "A Gist of recurring 'LLM UI smells' (monospace eyebrows, fingernail cards, performative copy, context-leakage reassurances) meant to be pasted into an agent for a self-audit pass. Simon ran it on his own project and it caught a smell he'd missed.",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "topics": [
+        "claude-code",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells",
+      "why": "A concrete anti-pattern checklist I'd actually run against my own Claude-built interfaces."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-08",
+      "id": "ebacc5aff535fb1f285f6c259f776d70a6eda1fa",
+      "published": "2026-12-07",
+      "score": 70,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "Simon built a transcription UI around Cohere's new Transcribe 2 models with Claude Opus 5.5, faking live transcription by re-processing a growing clip up to a 20-second cap on each pause. Most of the build happened from his phone via Claude Code Remote Control, previewed over Tailscale.",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "topics": [
+        "claude-code",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2",
+      "why": "A concrete unattended-agent build workflow and a real streaming workaround, exactly what this profile tracks."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-08",
+      "id": "1087f03a13c94f0a0fd94edfaa67ef51275d1f8b",
+      "published": "2026-12-07",
+      "score": 65,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "LLM 0.32 added reasoning-token display and an openai-endpoint command; Simon demos running Qwen 4 35B-A3B locally via llama-server through a single uvx command. The post doesn't explain what the --responses flag changes or describe any failure modes.",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "topics": [
+        "claude-code",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "why": "A real local-model workflow, but thin on the limits and quirks I actually want from this kind of post."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-08",
+      "id": "5a3da60e49834e2def816d5895103b09f15b6e4e",
+      "published": "2026-12-07",
+      "score": 62,
+      "source": "Import AI",
+      "source_url": "https://importai.substack.com/",
+      "summary": "Google's CellGemma predicts cell responses to drugs and gene edits from 564M single-cell profiles, beats baselines on all 146 shared splits, and ran over a million virtual drug simulations with wet-lab follow-up. A separate item on an agent publishing small open models for a week is mostly narrative, with no code or per-model numbers.",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "why": "CellGemma has real weights, evaluation and wet-lab validation; the other item lacks a reproducible recipe."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-07",
       "id": "4b3fac51bd36ec783e1e70e1ad9ff65db577edea",
       "published": "2026-12-06",
@@ -245,6 +356,24 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-08",
+      "id": "80085e56779b195e9134a76ba234b480436293a6",
+      "published": "2026-12-02",
+      "score": 85,
+      "source": "Azure Architecture Center",
+      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
+      "summary": "A full reference architecture for a basic Foundry chat app: App Service UI, Foundry Agent Service, AI Search grounding and Bing grounding, with a deployable GitHub sample and detailed reliability/security/cost tradeoffs. It's explicitly a POC architecture, with the production baseline linked separately.",
+      "title": "Basic Microsoft Foundry chat reference architecture",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/architecture/basic-microsoft-foundry-chat",
+      "why": "Exactly the kind of Foundry reference architecture with a diagram and real tradeoffs this profile weighs highest."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-03",
       "id": "b638bed4a1ef7d6bef54620c99196a683db50763",
       "published": "2026-12-02",
@@ -373,6 +502,24 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-08",
+      "id": "bc45fb6d29e29d1f329d88c0a527c4163a0c8137",
+      "published": "2026-12-01",
+      "score": 78,
+      "source": "Azure Architecture Center",
+      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
+      "summary": "Gives working Kusto queries for tracking per-client token usage and chargeback, and for capturing full prompts/completions, through an API Management gateway in front of Foundry Models. Also covers near-real-time monitoring via Event Hubs and the privacy/latency tradeoffs of logging model inputs and outputs.",
+      "title": "Implement advanced monitoring for Foundry Models through a gateway",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/guide/generative-ai-gateway-monitoring",
+      "why": "Real KQL queries for chargeback and auditing, not just a description of the pattern."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-02",
       "id": "ec551e2fe6c7e8c2ab860d1ef3f04603c1237436",
       "published": "2026-12-01",
@@ -387,6 +534,24 @@
       "type": "article",
       "url": "https://devblogs.microsoft.com/dotnet/build-a-decisionpowered-dotnet-agent-with-microsoft-agent-framework-and-microsoft-foundry",
       "why": "A concrete, typed, non-conversational agent pattern with a full deployment path."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-08",
+      "id": "2deab16348fbe8b23adf02b854e258c7215d6141",
+      "published": "2026-12-01",
+      "score": 76,
+      "source": "Azure Architecture Center",
+      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
+      "summary": "Walks through four gateway authentication scenarios for Foundry Models — external OIDC, client certificates, shared keys and multi-instance access — each with diagrams and concrete API Management policy recommendations. Includes specific advice like validating full certificate chains and using mTLS, with reasons to skip a gateway in simple setups.",
+      "title": "Provide custom authentication to Foundry Models through a gateway",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/guide/generative-ai-gateway-custom-authentication",
+      "why": "Concrete identity/security patterns for Foundry gateways, including when a gateway isn't worth it."
     },
     {
       "deepened": true,
@@ -406,6 +571,42 @@
       "type": "article",
       "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461",
       "why": "Concrete, reusable setup and troubleshooting steps for Claude Code on Azure identity."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-08",
+      "id": "e2bfc288c7d3cee02978ef71abcdbf0c1f37bfcf",
+      "published": "2026-12-01",
+      "score": 74,
+      "source": "Azure Architecture Center",
+      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
+      "summary": "Shows how a gateway load-balances and fails over across multiple Foundry model deployments, coordinating quota and routing so clients don't need to self-select endpoints. Diagrams and well-architected tradeoffs follow the same format as the rest of the Foundry gateway series.",
+      "title": "Use a gateway in front of multiple model deployments or instances",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/guide/generative-ai-gateway-multiple-models",
+      "why": "Concrete multi-deployment routing and failover pattern directly applicable to real Foundry workloads."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-08",
+      "id": "743c66085f3a4e262aaa41764f85c69d0f7f5dc4",
+      "published": "2026-12-01",
+      "score": 72,
+      "source": "Azure Architecture Center",
+      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
+      "summary": "Lays out the reliability, security, cost and performance tradeoffs of putting a gateway in front of Foundry Models, and compares AI Gateway, API Management and custom code as implementation options. Diagram-backed but conceptual — it points to the other gateway articles for concrete scenarios and code.",
+      "title": "Access Foundry Models and other language models through a gateway",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/guide/generative-ai-gateway",
+      "why": "The foundational framing for the rest of the Foundry gateway series, useful before picking an implementation."
     },
     {
       "deepened": true,
@@ -4944,144 +5145,13 @@
       "type": "article",
       "url": "https://openai.com/index/asana-browser-agent",
       "why": "Real cost figures, but vendor-published and mostly a workflow optimization."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-09",
-      "id": "f81a6d1c0f4794ddf987316f70aa415146c9dacf",
-      "published": "2026-10-08",
-      "score": 86,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Shows that text-only RAG retrieval misses documents whose defining attribute lives only in metadata: none of 19 configuration-change incident reviews contained the word 'configuration'.",
-      "title": "When the Answer Isn’t in the Document: Metadata-Aware Agentic RAG with Foundry IQ",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/when-the-answer-isn-t-in-the-document-metadata-aware-agentic-rag/ba-p/4562237",
-      "why": "Concrete grounding/retrieval failure mode on Azure AI Search with a measured example."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-09",
-      "id": "555f0ba27999e54f2f7adb6965ab9d76d8884466",
-      "published": "2026-10-08",
-      "score": 84,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "A study of Foundry's multi-turn Task Completion and Generated Rubric evaluators on voice-agent traces, examining call-level accuracy, agent ranking and run-to-run agreement, and arguing a session can look fine turn-by-turn while still failing overall.",
-      "title": "Evaluating Voice Agents: How Reliable Are Foundry's Multi-turn Evaluators?",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/evaluating-voice-agents-how-reliable-are-foundry-s-multi-turn/ba-p/4559697",
-      "why": "Rare evaluator-of-the-evaluator methodology directly useful for grounding agent eval decisions."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-09",
-      "id": "1b35443cec6d3b4d1a0e2adb2d2e3e9da67487e7",
-      "published": "2026-10-08",
-      "score": 82,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "An agentic port of the TypeScript compiler to Rust: Claude Opus 5.5 built a working v0 in ~10 hours for $24k, passing all 181,711 ported Go tests, after a GPT-based attempt spent $400k over months and plateaued at 84% compatibility.",
-      "title": "Port of the TypeScript compiler, checker and lsp to Rust, by LLM",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://github.com/pingdotgg/ts-rust",
-      "why": "A concrete, verifiable case for test-oracle-driven agentic coding at large scale, with real cost figures."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-09",
-      "id": "3295fd7388cdcc6b9960f1a156f29a0ebf71bbe0",
-      "published": "2026-10-08",
-      "score": 74,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "LittleBit compresses LLM weights below 1 bit via low-rank latent factorization, binarization and learned scales, with working training/eval code for Llama, Qwen and Gemma, though the repo itself reports no benchmark numbers.",
-      "title": "Sub-1-Bit LLM Compression via Latent Factorization",
-      "topics": [
-        "engineering",
-        "research"
-      ],
-      "type": "article",
-      "url": "https://github.com/SamsungLabs/LittleBit",
-      "why": "A reproducible sub-1-bit compression method with real code, cost implications for serving."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-09",
-      "id": "d52167838f81173166d1214bff943ea00ae40276",
-      "published": "2026-10-08",
-      "score": 72,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Claude Haiku 5.5 beats GPT-6 Luna on Artificial Analysis's Intelligence Index (43 vs 38) and Terminal-Bench (33% vs 13%) at matching list price, while losing on AutomationBench amid a pre-release refusal bug; Haiku is far more verbose.",
-      "title": "[AINews] Claude Haiku 5.5 — better than GPT-6 Luna at the same pricing",
-      "topics": [
-        "research",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.latent.space/p/ainews-claude-haiku-55-better-than",
-      "why": "A real cross-vendor capability and price comparison with numbers, not just a leaderboard claim."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "e553e7fc2ae61566127b34f743278a41889a5889",
-      "published": "2026-10-08",
-      "score": 72,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Azure Architecture Center's baseline architecture puts Application Gateway with a WAF in front of a zone-redundant App Service, reaching SQL Database, Key Vault and Storage only through Private Link and NSG-segmented subnets. A failed Application Gateway instance takes six to seven minutes to replace, so it recommends at least two or three zone-redundant instances.",
-      "title": "Baseline highly available zone-redundant web application",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/web-apps/app-service/architectures/baseline-zone-redundant",
-      "why": "A concrete, reviewable reference architecture with real availability and security tradeoffs."
-    },
-    {
-      "deepened": false,
-      "depth": "overview",
-      "first_seen": "2026-10-08",
-      "id": "d1e5eabdc14d609a0c41a8103e5a1f404afb9538",
-      "published": "2026-10-08",
-      "score": 62,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Claude Haiku 5.5 lands in Microsoft Foundry as a fast, cheap subagent model for routing, summarizing and small edits delegated by a planning model, priced about 75% below Haiku 4.5.",
-      "title": "Claude Haiku 5.5 is now available in Microsoft Foundry",
-      "topics": [
-        "azure",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-haiku-5-5-is-now-available-in-microsoft-foundry/ba-p/4562408",
-      "why": "Concrete cost figure and a planner/subagent delegation pattern worth knowing on Foundry."
     }
   ],
   "meta": {
-    "last_run": "2026-12-07T05:05:59Z",
-    "new_items": 4,
-    "run_date": "2026-12-07",
-    "total_items": 273,
+    "last_run": "2026-12-08T05:08:54Z",
+    "new_items": 11,
+    "run_date": "2026-12-08",
+    "total_items": 277,
     "window_days": 60
   }
 }
