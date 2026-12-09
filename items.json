@@ -3,6 +3,61 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-09",
+      "id": "930203b287f9a36629111624c6bd0f8821c58a67",
+      "published": "2026-12-08",
+      "score": 85,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "A deployable Azure sample puts API Management in front of Microsoft Web IQ, with concrete policies for domain scopes, tool allow-lists, per-team rate limits, and content-safety filtering, backed by Bicep templates in a public repo.",
+      "title": "Web Grounding for Enterprises",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/web-grounding-for-enterprises/ba-p/4578442",
+      "why": "A real, reviewable governance architecture for shared agent web access, with code."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-09",
+      "id": "eb8a665771b1e572b4a0d1b2a552cabcd88d940f",
+      "published": "2026-12-08",
+      "score": 82,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "A built testing app compared Web IQ, Foundry Web search, and Harness Web fetch side by side, finding site-scoped searches held up, attachment method changed results, and token cost varied more than 10x between paths.",
+      "title": "Search, Wrap, Fetch: Three Ways to Connect an Agent to the Web",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/search-wrap-fetch-three-ways-to-connect-an-agent-to-the-web/ba-p/4578897",
+      "why": "A reusable method for choosing the right web-access tool, with a real cost measurement."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-09",
+      "id": "44114bd57491b310170b562dcfdd0c229927809f",
+      "published": "2026-12-08",
+      "score": 75,
+      "source": "Semantic Kernel Blog",
+      "source_url": "https://devblogs.microsoft.com/semantic-kernel/",
+      "summary": "Microsoft Agent Framework 1.29.0 requires an explicit allowed-host list for HTTP and MCP calls, removes two constructors, and stops honoring HttpClient-level config like headers and timeouts for the MCP handler.",
+      "title": "Upgrade your declarative workflows for safer, more reliable outbound requests",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://devblogs.microsoft.com/agent-framework/upgrade-your-declarative-workflows-for-safer-more-reliable-outbound-requests",
+      "why": "Precise breaking-change and migration detail, not just a changelog line."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-08",
       "id": "4fe9823ebd8f52ddecddf1723d677ed55afabb64",
       "published": "2026-12-08",
@@ -17,6 +72,96 @@
       "type": "article",
       "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report",
       "why": "Concrete serving-cost numbers and a harness result I'd actually weigh when designing agent infrastructure."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-09",
+      "id": "bf2cfc9bf99be01863cf47387b08be100e94acca",
+      "published": "2026-12-08",
+      "score": 72,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "AI-search vendors now offer date-capped historical search so forecasting agents can be post-trained without seeing future answers. Perplexity reports a model trained this way beat a live-search-trained one on held-out Polymarket questions.",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://latent.space/p/time-travel",
+      "why": "A concrete fix for reward hacking in forecasting evals, with a real held-out result."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-09",
+      "id": "889eea4075189bb22da44a54efe3ad3f3fbf5765",
+      "published": "2026-12-08",
+      "score": 68,
+      "source": "The Pragmatic Engineer",
+      "source_url": "https://newsletter.pragmaticengineer.com/",
+      "summary": "Surveys decades of \"software factory\" attempts at GE, Hitachi, SDC and others, showing centralized standardization breaks down on unfamiliar or changing requirements, including a \"dark factory\" that failed within months.",
+      "title": "What’s a “software factory” anyway?",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "why": "A historically grounded anti-pattern, not just another AI-factory buzzword piece."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-09",
+      "id": "ea42761fd10143af0091bd1341a85b35abf3eb05",
+      "published": "2026-12-08",
+      "score": 68,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "A 933MB on-device transcription model was ported to ONNX and quantized to 4 bits, shrinking it to about 290MB and running real-time in a browser via WebAssembly, including on an iPhone.",
+      "title": "Earshot: speech to text that stays on your device",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot",
+      "why": "Working code and a concrete shrink ratio that changes what's runnable on-device."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-09",
+      "id": "250573c39c7c3df8f0ba1612343b759ef78d8b9c",
+      "published": "2026-12-08",
+      "score": 65,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Apify's CEO discusses agents paying per API call via protocols like x402, an invoice system that hit a 1,000-per-day cap, and developers earning over $2 million in October, four times the prior year.",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "topics": [
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/apify",
+      "why": "Real payment-protocol names and revenue numbers, though the page itself skips the trust-mechanism details."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-09",
+      "id": "9f4a43a0ea0695f7c084aa878ff888a87b6e6e42",
+      "published": "2026-12-08",
+      "score": 65,
+      "source": "Semantic Kernel Blog",
+      "source_url": "https://devblogs.microsoft.com/semantic-kernel/",
+      "summary": "The A2A Agent for .NET reaches release candidate, letting any AIAgent call remote agents over the open Agent2Agent protocol with streaming, sessions, and gRPC support, and now requires an explicit allowed-hosts list.",
+      "title": "A2A Agent for .NET Reaches Release Candidate",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://devblogs.microsoft.com/agent-framework/a2a-agent-for-net-reaches-release-candidate",
+      "why": "A feature-complete cross-framework agent protocol with real breaking-change detail."
     },
     {
       "deepened": true,
@@ -337,6 +482,24 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-09",
+      "id": "61dcf1169479ac822b31a5cef7d46fd39c77927b",
+      "published": "2026-12-02",
+      "score": 85,
+      "source": "Hacker News - agents",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "DeepMind had independent agent teams propose quantum-algorithm improvements verified by the Lean theorem prover, cutting costs up to 290x on one routine and 11.8x on a fusion-related circuit, with the verified library open-sourced.",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "why": "Reproducible agent-plus-verification method with concrete, checkable speedups."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-03",
       "id": "4c4389973af6c5c98a011b2b1b175ae544db1b6b",
       "published": "2026-12-02",
@@ -498,6 +661,24 @@
       "type": "article",
       "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/designing-systems-with-microsoft-decision-1-1-in-microsoft/ba-p/4570228",
       "why": "Concrete latency, cost and accuracy numbers for swapping LLM calls with a decision model."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-09",
+      "id": "4f6cf397732271c38974514e952b394394144f56",
+      "published": "2026-12-01",
+      "score": 82,
+      "source": "Hacker News - agents",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "Walks through scaling from one Claude Code session to ten-plus distributed workers across machines, naming the tools built along the way and the failure modes hit: premature completion claims, shallow review, and stalled agents.",
+      "title": "From one Claude Code session to a team of agents",
+      "topics": [
+        "claude-code"
+      ],
+      "type": "article",
+      "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+      "why": "A real multi-agent Claude Code workflow with named tools and concrete failure modes."
     },
     {
       "deepened": true,
@@ -4979,179 +5160,13 @@
       "type": "podcast",
       "url": "https://www.latent.space/p/biohub-deepmind",
       "why": "Deep research discussion with real implications for how models should be built."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-12",
-      "id": "a2d73decb1c12b92e6bd9f2e73820570815c3f86",
-      "published": "2026-10-09",
-      "score": 92,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Cockroach Labs ran a hospital-modeled pipeline of role-specific coding agents for five months, merging 1,238 PRs and over a million lines; Db2 support took two days and $4,172 in tokens versus a prior 9-month, $160K effort.",
-      "title": "Five months treating bugs like patients and coding agents like a medical team",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://www.cockroachlabs.com/blog/experiment-running-hospital-code/",
-      "why": "Exceptionally detailed, numbers-backed postmortem on running agents in production."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-12",
-      "id": "87dcf9a5de47a8741372c8f36edd5f3e501f88c4",
-      "published": "2026-10-09",
-      "score": 85,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "The author catalogs specific coding-agent failures: poor task parallelization, no model delegation, agents unaware of their own versions, unreadable plans, trivial overnight stops, and agents leaking API keys past vendor sandboxes.",
-      "title": "Why are coding agents so dumb?",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://mtlynch.io/why-are-coding-agents-so-dumb",
-      "why": "Sharp, example-driven catalogue of real agentic coding-tool failure modes."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-12",
-      "id": "992438874f535dcc575477b442e72cc2273dfb1c",
-      "published": "2026-10-09",
-      "score": 74,
-      "source": "Interconnects",
-      "source_url": "https://www.interconnects.ai/",
-      "summary": "Nathan Lambert argues near-term AI progress comes mainly from agents automating infrastructure and pretraining-research engineering rather than a takeoff toward superintelligence, predicting near-exponential falls in inference cost within a few years.",
-      "title": "I expect rapid progress but not towards general superintelligence",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://www.interconnects.ai/p/i-expect-rapid-progress-but-not-towards",
-      "why": "A grounded, specific argument about where real research gains will come from."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-12",
-      "id": "19c45cc3b756fb5c0165b19fdf2d6df823a59863",
-      "published": "2026-10-09",
-      "score": 74,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Simon Willison built a Django newsletter feature by talking to Codex's voice mode while cooking, then switched to typing to refine import scripts and merge the PR, calling voice ideal for multitasking but not daily use.",
-      "title": "A new feature for my blog, built using my voice",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/9/built-using-my-voice",
-      "why": "A concrete, firsthand account of a real agentic coding workflow and its limits."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-12",
-      "id": "595085953aeea904c72826e9ef449c4eb05a2baa",
-      "published": "2026-10-09",
-      "score": 72,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "bigarrow is a macOS tool and Claude Code/Codex skill that overlays transparent arrows, boxes and text to point a human at exactly what to click, without ever clicking or typing itself.",
-      "title": "Show HN: Let your AI agents paint big arrows, boxes and text on your screen",
-      "topics": [
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://github.com/franzenzenhofer/big-arrow-on-the-screen",
-      "why": "A well-explained, novel skill solving a real human-in-the-loop agent gap."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-12",
-      "id": "9906d1a4e4843a973dd4e7cd8efe33a2a4d99a38",
-      "published": "2026-10-09",
-      "score": 68,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Microsoft's new Decision-1 model (a tuned Qwen3.5-9B) scores fixed choices instead of generating text, reportedly topping 36 benchmarks and running 35x faster than GPT-6 Sol at $0.042/M input tokens, per Microsoft's self-reported figures.",
-      "title": "Introducing Microsoft-Decision-1 in Microsoft Foundry for decision and classification workloads",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/introducing-microsoft-decision-1-in-microsoft-foundry-for/ba-p/4562742",
-      "why": "Real cost/latency numbers for a workload, though entirely vendor self-reported."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-12",
-      "id": "b9df8007964b7d4ead60b1020a90e93072474acf",
-      "published": "2026-10-09",
-      "score": 68,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Microsoft Foundry's voice user simulator plays a goal-driven user against a voice agent, combining configurable scenarios, acoustic conditions like noise and telephone effects, and conversational dynamics like barge-in to pre-production test agent behavior.",
-      "title": "Beyond the Script: Evaluating Voice Agents with Voice User Simulator",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/beyond-the-script-evaluating-voice-agents-with-voice-user/ba-p/4559696",
-      "why": "A concrete evaluation methodology, though its example figures are illustrative."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-09",
-      "id": "4783e7a5e36c9d7500d934813b8e4ae74c872887",
-      "published": "2026-10-09",
-      "score": 63,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "ttok 1.0 switches its default tokenizer from GPT-4 to GPT-5/6, based on a third-party commit showing seven GPT models return identical counts on 31 fixtures.",
-      "title": "ttok 1.0",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/9/ttok",
-      "why": "A practical default change backed by narrow but concrete cross-model tokenizer evidence."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-12",
-      "id": "90995f7dbc9c26746d9c1348259bf95f75d89e72",
-      "published": "2026-10-09",
-      "score": 60,
-      "source": "OpenAI",
-      "source_url": "https://openai.com/news/",
-      "summary": "OpenAI's customer story reports Asana made its browser agent 76x cheaper and 5x faster on GPT-6.1 Sol, but third-party analysis shows most of the gain came from caching and screenshot workflow changes, not the model swap.",
-      "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://openai.com/index/asana-browser-agent",
-      "why": "Real cost figures, but vendor-published and mostly a workflow optimization."
     }
   ],
   "meta": {
-    "last_run": "2026-12-08T05:08:54Z",
-    "new_items": 11,
-    "run_date": "2026-12-08",
-    "total_items": 277,
+    "last_run": "2026-12-09T05:09:52Z",
+    "new_items": 10,
+    "run_date": "2026-12-09",
+    "total_items": 278,
     "window_days": 60
   }
 }
