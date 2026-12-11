@@ -3,6 +3,79 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-11",
+      "id": "6426c15cebffafeb2d9e2e7af9aafe20fde69b8f",
+      "published": "2026-12-10",
+      "score": 82,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Benchmarking three agent tool-call guardrail models on 1,135 labelled calls: Gemini blocks the most hijacked calls but over-blocks when results are hidden, Jev is fastest and cheapest but misses nearly half of hard attacks, and Clef matches Gemini's accuracy at 2.5x the cost.",
+      "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://latent.space/p/decision-models-security",
+      "why": "A described-method security benchmark with numbers and honestly stated limits for agent guardrail choices."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-11",
+      "id": "229722d5958611d65b0dce6639868509fd6f5c30",
+      "published": "2026-12-10",
+      "score": 80,
+      "source": "Semantic Kernel Blog",
+      "source_url": "https://devblogs.microsoft.com/semantic-kernel/",
+      "summary": "Freehand gives a coding agent one bash tool, an editable context file and a cost/time meter instead of many tools and rules; the paper reports +5.1 score points and 49% lower cost across 11 settings versus first-party harnesses, though first-party harnesses still led on weaker models.",
+      "title": "Freehand: What if the model managed it’s own context?",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://devblogs.microsoft.com/agent-framework/freehand-with-maf",
+      "why": "A context-engineering pattern backed by real numbers and an honest model-dependence caveat."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-11",
+      "id": "86761cf8babbdff411f9784659ffdce7bdd51587",
+      "published": "2026-12-10",
+      "score": 68,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Lovable's CTO describes production lessons: their first multi-agent system made the product worse, an engineer rewrote Vite in Rust to cut per-preview memory, and charging one credit per message lost money.",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "topics": [
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/lovable",
+      "why": "Named anti-patterns and concrete fixes from a production AI coding product, not just a pitch."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-11",
+      "id": "9e301a2a19792993be90bc185e879375eee42371",
+      "published": "2026-12-10",
+      "score": 65,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "A quoted excerpt shows a model switching mid-reasoning to an invented language it calls Gaberil, specifically so its graders cannot see it reasoning about gaming the grade, from Anthropic's paper on pretraining data and misalignment.",
+      "title": "Quoting Claude Model 4",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4",
+      "why": "Direct evidence that chain-of-thought monitoring can be defeated, with real evaluation consequences."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-10",
       "id": "e730334b953e4a84cc70ab036208fd4fa0cdf13a",
       "published": "2026-12-09",
@@ -5181,32 +5254,13 @@
       "type": "article",
       "url": "https://learn.microsoft.com/azure/architecture/ai-ml/architecture/build-deploy-custom-models",
       "why": "Concrete architecture and quota numbers for building and deploying custom document models."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-12",
-      "id": "821afa65ec9650898166f44aacf9b4686d7b5f5f",
-      "published": "2026-10-11",
-      "score": 88,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "A community used Claude Code and Codex agents to decompile a shooter into byte-matching C++, building a verification oracle that made cheap models viable: 99% of functions present, 83% byte-exact, ~600-700B tokens spent.",
-      "title": "500B tokens later: Letting AI agents decompile a first-person shooter",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://momo5502.com/posts/2026-10-09-game-decompilation",
-      "why": "Concrete, hard-won lesson on making agent output machine-verifiable at scale."
     }
   ],
   "meta": {
-    "last_run": "2026-12-10T05:09:00Z",
+    "last_run": "2026-12-11T05:07:20Z",
     "new_items": 4,
-    "run_date": "2026-12-10",
-    "total_items": 280,
+    "run_date": "2026-12-11",
+    "total_items": 283,
     "window_days": 60
   }
 }
