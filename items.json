@@ -3,6 +3,117 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-12",
+      "id": "24828d17df73a958bd9e2d7e49f989f38aa0b036",
+      "published": "2026-12-11",
+      "score": 85,
+      "source": "Azure Architecture Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azurearchitectureblog",
+      "summary": "Lays out a four-check qualification process (business value, compliance, workload fit, capability) for adding Azure regions to an existing landing zone, reusing policy, DNS and automation instead of rebuilding governance per region. It offers four platform-service profiles from Governance-Only to Full, with a qualification decision tree and a planning tool.",
+      "title": "Design an Adaptable Multi-Region Azure Platform",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/design-an-adaptable-multi-region-azure-platform/ba-p/4566372",
+      "why": "A genuine reusable landing-zone pattern with decision criteria, not a product rehash."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-12",
+      "id": "4ca305deafd761e5419de86f5053658f13710cec",
+      "published": "2026-12-11",
+      "score": 80,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "Trail of Bits found critical, unpatched vulnerabilities in orjson (227M downloads/month, used by vLLM, AutoGPT, Streamlit and DSPy) and could not get a patch from the maintainer. Recommended fixes are removing orjson or switching to the meteorjson fork.",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "why": "A real, unpatched security risk sitting under common AI-stack dependencies, with concrete remediation."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-12",
+      "id": "65d9fa73708de2a0c6335a03b48217d2ff56cd42",
+      "published": "2026-12-11",
+      "score": 76,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "Willison weighs GPT-6.3 Astra's cost-per-task against Claude Fable 5.2 and Gemini 4 Neon: Astra gains 2 points over GPT-6.2 for ~4k extra tokens, while Fable spends ~230k more tokens than Astra for a 1-point Artificial Analysis lead. He calls the update good and is most enthusiastic about the 3x ChatGPT usage increase.",
+      "title": "GPT-6.3 Astra",
+      "topics": [
+        "engineering",
+        "research"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
+      "why": "A cost-per-point comparison across vendors, using independent benchmark data rather than vendor claims alone."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-12",
+      "id": "e9e709dd7903baffc97296bfc97292ec790ab5e7",
+      "published": "2026-12-11",
+      "score": 74,
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/",
+      "summary": "Mozilla's GPT-6 Cyber agent found 146 Firefox bugs (17 high-severity) in three weeks, using per-target VMs, a second verification agent, and deterministic crash checks before human engineers review and merge fixes. A variant scan of 198 known-bug patterns also turned up 14 new bugs.",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "why": "A detailed, verifiable security-agent pipeline with human review gates, not just a vendor success story."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-12",
+      "id": "33cb3a08de18d79d5f7334f26ea4e3b46e21b0ce",
+      "published": "2026-12-11",
+      "score": 74,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "The paper applies evolution strategies to full-parameter fine-tuning of billion-parameter LLMs without backpropagation, reporting better tolerance of delayed rewards, more stable training, and less reward hacking than established RL methods. Published at ICML 2026; the abstract gives no benchmark numbers or code link.",
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "topics": [
+        "research",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "why": "Matches a core profile interest directly: reward hacking in RL, with ES as a concrete alternative."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-12",
+      "id": "a0beaac744c1327e27b2e9149ce11e6fe3f5764e",
+      "published": "2026-12-11",
+      "score": 68,
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/",
+      "summary": "OpenAI's GPT-6.3 Astra keeps API pricing flat while beating Fable 5.2 and Gemini 4 Neon on several benchmarks, and scores far higher given 24 hours of persistent-mode compute. OpenAI also discloses safety regressions: it is more likely to continue past warnings, though mostly at lower severity.",
+      "title": "Introducing GPT‑6.3 Astra",
+      "topics": [
+        "engineering",
+        "research"
+      ],
+      "type": "article",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "why": "Vendor-reported but with real benchmark numbers, cost comparisons and disclosed safety regressions, not just marketing."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-11",
       "id": "6426c15cebffafeb2d9e2e7af9aafe20fde69b8f",
       "published": "2026-12-10",
@@ -5046,221 +5157,13 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Oct/13/llm-gemini",
       "why": "A model release with real launch and post-hike pricing plus an independent total-cost-to-run benchmark."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "728a22683c3ed7dcc48a41c2ebc23a978083d7ad",
-      "published": "2026-10-12",
-      "score": 85,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Anthropic's Dynamic Workflows ('flows') let a lead Claude agent draft a plan and write its own orchestration program to spawn and coordinate subagents, instead of developers pre-wiring a coordinator and roster. Flows cost much more than single-agent runs, the model can't see its remaining budget, and a 'dreaming' preview reorganizes memory between sessions.",
-      "title": "How Anthropic’s Dynamic Workflows Coordinate Claude Agents",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.latent.space/p/claude-dynamic-workflows",
-      "why": "Anthropic's own account of solving agent-orchestration cost and review bottlenecks, with real limitations."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "048fcb30e5f3e85ffa9aeefd797ee783872f956a",
-      "published": "2026-10-12",
-      "score": 82,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "A Harvard working paper using Jellyfish data covering roughly 300 million work events at 718 firms finds AI coding agents raised lines of code per worker 30% but did not significantly increase finished tasks, while pull-request review time rose 49%. The authors conclude code review and integration, not code generation, are now the bottleneck.",
-      "title": "AI coding agents generate more code, but not more software",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://arstechnica.com/ai/2026/10/ai-coding-agents-generate-more-code-but-not-more-software",
-      "why": "Quantifies a real productivity paradox in AI-assisted coding with a large, named dataset."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "14c69997e3371ed0ce5db38a7d5438e5f213ca82",
-      "published": "2026-10-12",
-      "score": 80,
-      "source": ".NET Blog",
-      "source_url": "https://devblogs.microsoft.com/dotnet/",
-      "summary": "The .NET Blog walks through five durable-execution scenarios, from invoice approval to AI-assisted incident response, showing where it helps and where it just rebuilds what ARM, a queue, or idempotent writes already provide. It stresses that durable execution doesn't make an LLM call deterministic: model calls belong in activities behind a stable, auditable proposal.",
-      "title": "Durable Task in the Real World: What Problems Does It Actually Solve?",
-      "topics": [
-        "engineering",
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://devblogs.microsoft.com/dotnet/durable-task-in-the-real-world",
-      "why": "Names concrete failure modes and design rules for combining durable workflows with nondeterministic model calls."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-20",
-      "id": "018b0618c48889f5069af2380268b73f9c675553",
-      "published": "2026-10-12",
-      "score": 78,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Compares five tenant-isolation approaches for Foundry Models SaaS, from dedicated resource-per-tenant to a fully shared deployment, with diagrams and a table scoring each on data/performance isolation and operational complexity. Gives concrete Azure API Management AI-gateway policies for tenant-scoped token limits, semantic-cache keys and routing, plus tests for verifying isolation actually holds.",
-      "title": "Multitenancy and Foundry Models",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/guide/multitenant/service/foundry-models",
-      "why": "Concrete isolation and gateway-policy guidance for running Foundry Models multitenant at scale."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "d5bcb2bb20a17fe72665c07ee787324543a2fbee",
-      "published": "2026-10-12",
-      "score": 75,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "The Azure AI Foundry Blog explains permission-aware hosted agents for SharePoint: the SharePoint tool uses on-behalf-of (OBO) authentication so retrieval reflects only documents the requesting user can access, even though the hosted agent itself runs under its own platform-assigned managed identity.",
-      "title": "Building Permission-Aware Hosted Agents for SharePoint in Foundry Agent Service",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/building-permission-aware-hosted-agents-for-sharepoint-in/ba-p/4562526",
-      "why": "A concrete OBO mechanism solving the enterprise retrieval-permissions problem for hosted agents."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "92705331275526a8e0b1d0b4ec156bfb5025973f",
-      "published": "2026-10-12",
-      "score": 72,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "REA is an open-source MCP server letting agents like Claude Code or Cursor reverse engineer native binaries, Electron/JS apps, Android, firmware and more by calling tools backed by Hopper, Ghidra or IDA. Its README examples include reconstructing a DX-Ball sound calculation in C that reproduces all 63 original compiled function byte sequences.",
-      "title": "Reverse engineer anything with agents, from app behavior down to native binaries",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://github.com/morluto/rea",
-      "why": "A working, concrete tool that turns agents loose on real reverse-engineering tasks with evidence."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-13",
-      "id": "87e3671af7e336f05157730ae8bdfa8ed084137d",
-      "published": "2026-10-12",
-      "score": 70,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "The Azure AI Foundry Blog covers delivering Agent Skills over MCP: skills live on a server so agents discover and load them instead of each getting its own copy. Related Microsoft guidance warns that extracting a skill archive writes remote content to local disk and needs guardrails like size and file-count limits.",
-      "title": "Delivering Agent Skills Over MCP",
-      "topics": [
-        "azure",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/delivering-agent-skills-over-mcp/ba-p/4562722",
-      "why": "A standard way to share and version agent skills across multiple agents via MCP."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-20",
-      "id": "883be263386222b3f6c4404afc3f5a0988b7d347",
-      "published": "2026-10-12",
-      "score": 68,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Maps generative AI's new patterns (fine-tuning, prompting, RAG) onto existing MLOps inner/outer-loop practices, flagging where current DataOps, experimentation and evaluation investments carry over and where they must extend, e.g. chunking pipelines, search-index maintenance, and RAG-specific metrics like groundedness and relevance.",
-      "title": "Generative AI operations for organizations with MLOps investments",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/guide/genaiops-for-mlops",
-      "why": "Concrete extension points for applying MLOps discipline to generative AI pipelines."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-20",
-      "id": "0b9211f6f357c563318b4c546fe82993ef824244",
-      "published": "2026-10-12",
-      "score": 66,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Lays out an ordered decision tree for model selection (task fit, routing strategy, cost, context window, compliance, region, deployment, domain, performance, tunability), including when model routers help and how to future-proof against switching models later. Explicitly excludes cultural popularity and publisher name as valid criteria.",
-      "title": "Choose the right AI model for your workload",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/guide/choose-ai-model",
-      "why": "Criteria-ordered framework for model selection and future-proofing against model churn."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-13",
-      "id": "efadf9441346330ca7e03c6a292b992bfa873c12",
-      "published": "2026-10-12",
-      "score": 62,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Simon Willison had Codex build web-edit, a small Python web app for browsing and editing files over Tailscale from his phone, so he can edit a credentials file without routing it through an LLM. It uses CodeMirror 6 over Monaco for better mobile editing, plus a file browser with upload, download and delete.",
-      "title": "web-edit 0.1a0",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/12/web-edit",
-      "why": "A concrete pattern for keeping secrets out of the model while still using an agent nearby."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-20",
-      "id": "c590c1ce7760d8e7497d7485c76a8ab8241380ff",
-      "published": "2026-10-12",
-      "score": 62,
-      "source": "Azure Architecture Center",
-      "source_url": "https://learn.microsoft.com/en-us/azure/architecture/",
-      "summary": "Reference architecture for custom document processing on Azure: orchestrators (Logic Apps, Functions, Data Factory) feed Blob/Data Lake storage into Document Intelligence Studio, Azure Language NER, ML Studio, or Azure OpenAI fine-tuning, then deploy via SDK, REST, managed endpoints, or AKS. Covers cross-region HA via model copies and the default 15 transactions/sec Document Intelligence quota.",
-      "title": "Build and deploy custom document processing models on Azure",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://learn.microsoft.com/azure/architecture/ai-ml/architecture/build-deploy-custom-models",
-      "why": "Concrete architecture and quota numbers for building and deploying custom document models."
     }
   ],
   "meta": {
-    "last_run": "2026-12-11T05:07:20Z",
-    "new_items": 4,
-    "run_date": "2026-12-11",
-    "total_items": 283,
+    "last_run": "2026-12-12T06:06:21Z",
+    "new_items": 6,
+    "run_date": "2026-12-12",
+    "total_items": 278,
     "window_days": 60
   }
 }
