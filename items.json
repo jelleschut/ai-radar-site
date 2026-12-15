@@ -3,6 +3,62 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-15",
+      "id": "8e7c500c1b8fdec489c101718db40478c0f97a42",
+      "published": "2026-12-14",
+      "score": 90,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Microsoft Foundry's hosted agents run Claude Code, Pi, OpenCode and Codex under per-session sandboxes and the agent's own Entra identity via a small Responses-API adapter, no gateway or API keys needed. The post measures real per-turn latency (2-10s for Pi, 3-88s for OpenCode) and documents sandboxing, token-refresh and config-override pitfalls.",
+      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "topics": [
+        "azure",
+        "claude-code"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-hosted-agents-run-coding-harnesses-like-opencode-and-pi/ba-p/4580384",
+      "why": "A rare reference architecture with measured latency numbers and real security gotchas for running coding agents at scale."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-15",
+      "id": "ed86357ab2650befaa4347eab0501a18f4d9a3dc",
+      "published": "2026-12-14",
+      "score": 70,
+      "source": "Interconnects",
+      "source_url": "https://www.interconnects.ai/",
+      "summary": "Interconnects covers DeepSeek-V4.1-Flash, Thinking Machines' Inkling-2 pair and Kimi-K3.1-Pro with concrete parameter counts and licenses, plus two proposed US bills (SAFE AI Act, TRACE Act) that would shift liability and add KYC checks onto open-weight models.",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "why": "Organizes a fast-moving open-model field with real license and regulatory detail, not just a links list."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-15",
+      "id": "bb18d9852ed181ecccfeb66a4794baf5c07e530e",
+      "published": "2026-12-14",
+      "score": 68,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "Sebastian Raschka's calculator estimates inference memory (weights plus KV cache) across precisions and context lengths for a huge range of open models, with a documented byte-level methodology and explicit list of what it excludes (activations, training states, multi-GPU sharding).",
+      "title": "LLM Memory Calculator",
+      "topics": [
+        "engineering",
+        "research"
+      ],
+      "type": "article",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+      "why": "A genuinely useful, well-documented sizing tool for planning real model deployments."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-14",
       "id": "ee9a46c1cdcaac1cc0bd9f0a4bc696695acf5d92",
       "published": "2026-12-13",
@@ -4951,107 +5007,13 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Oct/16/code-review",
       "why": "Describes a real practice change in how an agentic team runs code review."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-16",
-      "id": "f47faecd9f3c65785f67adb48bbb1903b3801657",
-      "published": "2026-10-15",
-      "score": 82,
-      "source": "Semantic Kernel Blog",
-      "source_url": "https://devblogs.microsoft.com/semantic-kernel/",
-      "summary": "Microsoft Agent Framework for Python ports Semantic Kernel's vector-store model forward: a @vectorstoremodel decorator with typed key/data/vector fields, collections with upsert and search, and portable Filter objects, plus new agent-facing pieces like create_vector_search_tool and a vector-backed history provider, across eleven backends including Azure AI Search and pgvector.",
-      "title": "Vector stores in Agent Framework for Python: familiar foundations, streamlined for agents",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://devblogs.microsoft.com/agent-framework/vector-stores-in-python-agent-framework-familiar-foundations-streamlined-for-agents",
-      "why": "A concrete, typed RAG API spanning many backends, with agent tools and history built in."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-17",
-      "id": "2cf7b587d05289dbca99641df0fe10a06691a472",
-      "published": "2026-10-15",
-      "score": 72,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Willison had Claude Code (Opus 5.5 Extra) build a shareable LaTeX renderer that stores source in the URL fragment; pointing it at his existing SVG-sandbox and gist-loading tools let it reuse proven patterns, though he himself still had to flag the XSS risk.",
-      "title": "LaTeX renderer",
-      "topics": [
-        "claude-code",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/15/latex",
-      "why": "Shows a concrete agentic build workflow, including prompt reuse and where human review was still needed."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-16",
-      "id": "0e4f8374803f0b7c68099515797f014d4488fcba",
-      "published": "2026-10-15",
-      "score": 70,
-      "source": "The Pragmatic Engineer",
-      "source_url": "https://newsletter.pragmaticengineer.com/",
-      "summary": "Behind The Pragmatic Engineer's paywall, secondary reporting says Anthropic replaced Git with its own Scion version-control system and a code-review tool called Antique, as daily merges grew from about 2,500 to over 30,000 within a year.",
-      "title": "The Pulse: OpenAI software engineer accused of spying",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-openai-software-engineer",
-      "why": "A real infrastructure-scaling decision, confirmed only through secondary reporting, not the primary source."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-16",
-      "id": "dc9ed14da7f573e56986f39aab9e2ebea1ba4c04",
-      "published": "2026-10-15",
-      "score": 65,
-      "source": "Anthropic News (unofficial mirror)",
-      "source_url": "https://www.anthropic.com/news",
-      "summary": "Anthropic is giving six METR staff employee-like access as its most open evaluator tier, alongside SecureBio, Accenture and Faculty at narrower tiers, with publication rights and redactions limited to categories like architecture and customer data.",
-      "title": "An update on independent evaluators",
-      "topics": [
-        "engineering",
-        "research"
-      ],
-      "type": "article",
-      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-      "why": "Real governance detail on vetting outside evaluators, though light on evaluation methodology itself."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-16",
-      "id": "18ad39ec403a00a7f1668866378ed1dc829ff427",
-      "published": "2026-10-15",
-      "score": 62,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Meta's coding-optimized Muse Spark line reports real gains elsewhere, such as 75.4 on DeepSWE v1.1 and 88.8 on Terminal-Bench 2.1 for version 1.3, but this Foundry listing itself gave no benchmarks and its open-weight claim stayed unverifiable.",
-      "title": "Muse Spark Open is available in Microsoft Foundry Models",
-      "topics": [
-        "azure",
-        "research"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/muse-spark-open-is-available-in-microsoft-foundry-models/ba-p/4564585",
-      "why": "A credible coding-model family, though this specific Foundry open-weight claim could not be confirmed."
     }
   ],
   "meta": {
-    "last_run": "2026-12-14T06:06:01Z",
-    "new_items": 4,
-    "run_date": "2026-12-14",
-    "total_items": 272,
+    "last_run": "2026-12-15T06:08:13Z",
+    "new_items": 3,
+    "run_date": "2026-12-15",
+    "total_items": 270,
     "window_days": 60
   }
 }
