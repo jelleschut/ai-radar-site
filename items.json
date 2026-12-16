@@ -3,6 +3,135 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-16",
+      "id": "c312be137a45f1cb4d884d8fd8fca67ac584a674",
+      "published": "2026-12-15",
+      "score": 85,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Shows the full trace-evaluate-optimize loop in Microsoft Foundry: OpenTelemetry instrumentation code and an ExternalAgentDefinition snippet register an agent running outside Foundry, after which Insights mines seven days of traces and an Optimize step proposes instruction changes capped at a 2% quality regression.",
+      "title": "How Microsoft Foundry observes, evaluates and improves your agents, wherever they run",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/how-microsoft-foundry-observes-evaluates-and-improves-your/ba-p/4581511",
+      "why": "A genuine reference architecture with working code for observing and improving agents wherever they run."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-16",
+      "id": "2ec4fe86c1d0b755c40e5f8f4a8f548df88c098b",
+      "published": "2026-12-15",
+      "score": 80,
+      "source": "The Pragmatic Engineer",
+      "source_url": "https://newsletter.pragmaticengineer.com/",
+      "summary": "Expo's founder built an AI-native language and compiler called Contract, orchestrating roughly 19 machines via Tailscale and 2,000 cross-linked markdown specs so agents write and review almost all the code themselves. Pre-alpha and largely solo, it already claims scrolling performance near native on iOS and Android, by the creator's own unverified benchmarks.",
+      "title": "One dev, a new language, three months: the story of Exact",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
+      "why": "A real large-scale agent-driven build, with unverified self-reported performance claims as the caveat."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-16",
+      "id": "4474ad40f1555cd46d463ce5cf5e86f73deb8f60",
+      "published": "2026-12-15",
+      "score": 80,
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/",
+      "summary": "OpenAI's GPT-6 Cyber exploited an NGINX HTTP/2 memory-disclosure bug (CVE-2026-123007) by adapting its attack live against the running process instead of following a fixed script, succeeding in every run where a hardcoded exploit failed in every one. OpenAI argues this narrows the gap between 'vulnerable' and 'reliably exploitable' and should feed into CVSS scoring.",
+      "title": "Dynamic Weird Machine Programming",
+      "topics": [
+        "research",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "why": "A reproducible, quantified security-exploitation result with direct implications for how I'd assess exploitability."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-16",
+      "id": "ee80c8b267d0d138b157a2b6cd3d05defff6a52c",
+      "published": "2026-12-15",
+      "score": 75,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "The Go project's new contribution policy puts accountability on the human, not the tool: self-review and full understanding of every line are required, AI tools can never be listed as co-authors, and unreviewed LLM drafts must be labelled as such. Non-compliant submissions can be closed without review, and the team is weighing an AGENTS.md file.",
+      "title": "Go Contributions in the LLM Era",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://go.dev/blog/llm-era",
+      "why": "A concrete, enforceable governance policy for LLM-assisted contributions at a major open-source project."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-16",
+      "id": "62e253ceeb2c8d76bc6ae9b9e764d3d65d575da2",
+      "published": "2026-12-15",
+      "score": 72,
+      "source": ".NET Blog",
+      "source_url": "https://devblogs.microsoft.com/dotnet/",
+      "summary": "Microsoft.Extensions.AI's experimental IDecisionClient gives a typed API for binary, choice and score decisions returned as probabilities, backed by OpenAI's Decisions protocol or local models via llama.cpp or Ollama. It shows full builder code for a ticket-triage example, and flags missing OpenTelemetry support and the need for your own calibration.",
+      "title": "Introducing IDecisionClient (experimental): Ask AI models for decisions in .NET",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://devblogs.microsoft.com/dotnet/decisions-dotnet-preview",
+      "why": "A real, working SDK pattern for structured decisions, with honest limitations called out."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-16",
+      "id": "54640eda3720078d71bb6f0701cdf7c59bf230c6",
+      "published": "2026-12-15",
+      "score": 70,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "A podcast on Harbor, the agent-eval framework behind Terminal-Bench, covering task design (sandbox plus verifier), parallel isolated trials, testing graders against agents that try to cheat, and rubrics for subjective quality. It cites $3K-10K as the cost of building a single high-quality eval task.",
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "topics": [
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/harbor",
+      "why": "Substantive evals methodology with real cost and adversarial-grader-testing detail, not just adoption hype."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-16",
+      "id": "714dc2c9fa2f1cf1d59986e10d2a24fb804f06f6",
+      "published": "2026-12-15",
+      "score": 68,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "An arXiv paper evolves an LLM's external memory as a knowledge hypergraph, searching over its structure and content and keeping changes only with validated empirical gains. Across medical, chemical and legal benchmarks it beats other retrieval and harness-optimization methods, and a selected hypergraph still helps when transferred to a different frozen model.",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "topics": [
+        "research",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "why": "A real research result with cross-benchmark evidence and transfer, though code release isn't confirmed."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-15",
       "id": "8e7c500c1b8fdec489c101718db40478c0f97a42",
       "published": "2026-12-14",
@@ -4969,51 +5098,13 @@
       "type": "article",
       "url": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
       "why": "Actionable open-weight model specs and license terms, mixed with speculative market commentary."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-17",
-      "id": "bdafb2e343131dc9b66576c3c1518b8dbc2331f1",
-      "published": "2026-10-16",
-      "score": 82,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Microsoft fine-tuned gpt-oss-20b/120b with Foundry Interactive Training for schema-guided invoice extraction; baseline open models missed fields or returned invalid JSON, and fine-tuning reportedly lifted F1 by 85% on a held-out 37-line-item invoice.",
-      "title": "Information Extraction with Low-Inference-Cost Models: 85% F1 Gain via Foundry Interactive Training",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/information-extraction-with-low-inference-cost-models-85-f1-gain/ba-p/4563661",
-      "why": "Reports a described method and a measured F1 gain for a concrete low-cost extraction pipeline."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-17",
-      "id": "50e25bfb1e8370f92ea85417fd3783834074078f",
-      "published": "2026-10-16",
-      "score": 80,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Quotes the Claude Code team describing a shift from end-of-PR review to continuous review during development, where Claude reviews and fixes most changes before a human looks, freeing human attention for harder questions.",
-      "title": "Quoting Addy Osmani, Morgan Westlee Lunt, and Qing Wang",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/16/code-review",
-      "why": "Describes a real practice change in how an agentic team runs code review."
     }
   ],
   "meta": {
-    "last_run": "2026-12-15T06:08:13Z",
-    "new_items": 3,
-    "run_date": "2026-12-15",
-    "total_items": 270,
+    "last_run": "2026-12-16T06:09:20Z",
+    "new_items": 7,
+    "run_date": "2026-12-16",
+    "total_items": 275,
     "window_days": 60
   }
 }
