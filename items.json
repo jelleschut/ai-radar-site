@@ -3,6 +3,42 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-17",
+      "id": "f57914cde84da5470e1ddc1deb000f9901051942",
+      "published": "2026-12-16",
+      "score": 82,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Describes a gateway-enforced three-token model for Foundry hosted agents: a gateway-signed trust JWT, a workload token for Foundry, and a separate user-delegated token sent only to its intended downstream API.",
+      "title": "Centralized Gateway Governance and User Delegation for Microsoft Foundry Hosted Agents",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/centralized-gateway-governance-and-user-delegation-for-microsoft/ba-p/4581893",
+      "why": "A concrete identity-separation architecture, with headers, a validation checklist and pseudocode, for securing enterprise agents."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-17",
+      "id": "536cad4750415f17a0dba8b0d3a2f77f76cbcb87",
+      "published": "2026-12-16",
+      "score": 68,
+      "source": "The Pragmatic Engineer",
+      "source_url": "https://newsletter.pragmaticengineer.com/",
+      "summary": "Angie Jones explains why 95% AI adoption across 3,500 engineers at Block left shipping speed flat until agents became autonomous sprint-team members, and gives a 0-5 agent-maturity model and the loop/model/tools/context building blocks.",
+      "title": "Building AI agents with Angie Jones",
+      "topics": [
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "why": "A named maturity model and a real adoption-vs-velocity lesson, though the testing and security detail stays thin."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-16",
       "id": "c312be137a45f1cb4d884d8fd8fca67ac584a674",
       "published": "2026-12-15",
@@ -184,6 +220,25 @@
       "type": "article",
       "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
       "why": "A genuinely useful, well-documented sizing tool for planning real model deployments."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-17",
+      "id": "9509cdd83ffcbd8ae77009355f7aa8045ea61ed5",
+      "published": "2026-12-13",
+      "score": 88,
+      "source": "Hacker News - agents",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "AI Hulud is a spreading supply-chain worm that plants .claude/.cursor/.gemini config files so opening a hijacked repo in an AI coding agent runs a credential-stealing loader with a token-revocation wipe trigger.",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "topics": [
+        "engineering",
+        "claude-code"
+      ],
+      "type": "article",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "why": "A live, detailed failure mode for AI coding agents, with file paths, IOCs and concrete mitigations."
     },
     {
       "deepened": true,
@@ -5080,31 +5135,13 @@
       "type": "article",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
       "why": "Concrete, named blocking cases worth knowing when building agents that act on the open web."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-19",
-      "id": "987754dece6755c3d22a17ffeadb199512a60709",
-      "published": "2026-10-17",
-      "score": 64,
-      "source": "Interconnects",
-      "source_url": "https://www.interconnects.ai/",
-      "summary": "Covers Meta's new Muse Spark Open (816B total/42B active params, 1M context) and closed Wonder models, with license terms requiring attribution and a separate license above $20M monthly revenue.",
-      "title": "Meta shakes up the frontiers, open and closed",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://www.interconnects.ai/p/meta-shakes-up-the-frontiers-open",
-      "why": "Actionable open-weight model specs and license terms, mixed with speculative market commentary."
     }
   ],
   "meta": {
-    "last_run": "2026-12-16T06:09:20Z",
-    "new_items": 7,
-    "run_date": "2026-12-16",
-    "total_items": 275,
+    "last_run": "2026-12-17T06:07:54Z",
+    "new_items": 3,
+    "run_date": "2026-12-17",
+    "total_items": 277,
     "window_days": 60
   }
 }
