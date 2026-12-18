@@ -3,6 +3,135 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-18",
+      "id": "1ac17e5a29e6c465d7b4c6763f7c9568dfc8c7f0",
+      "published": "2026-12-17",
+      "score": 85,
+      "source": "Hamel Husain",
+      "source_url": "https://hamel.dev/",
+      "summary": "Eugene Yan's review of ~20 widely cited AI benchmarks found impossible tasks, grader errors, and judges penalizing careful work; adding unstated requirements swung one model's score from 63% to 89%, and reruns swung another 58% to 77%.",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "topics": [
+        "engineering",
+        "research"
+      ],
+      "type": "article",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
+      "why": "A described method shows why public benchmark scores shouldn't drive model choice alone."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-18",
+      "id": "048f890c8004a145efef0dcd9501d5e9dde48cb1",
+      "published": "2026-12-17",
+      "score": 85,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Microsoft and Rakuten fine-tuned a 138B-parameter MoE model as a shopping agent via agentic RFT on Foundry, raising success on a 2.7M-product benchmark from 49.4% to 72.5% (matching GPT-6.1 Sol's 72.9%), mainly by filtering synthetic tasks for real difficulty rather than adding more of them.",
+      "title": "Flash Model, Frontier Results: Training a Shopping Agent with Agentic RFT on Microsoft Foundry",
+      "topics": [
+        "azure",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/flash-model-frontier-results-training-a-shopping-agent-with/ba-p/4581967",
+      "why": "Real fine-tuning numbers and honest caveats on what the synthetic-data filtering actually bought."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-18",
+      "id": "1c6cc9c119626c26f00d15527708067b3906be5e",
+      "published": "2026-12-17",
+      "score": 82,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "A Terraform/AzAPI walkthrough wires a Foundry hosted agent through Azure AI Gateway, moving off the deprecated AIGateway SKU (removed after January 15, 2027) and into OpenTelemetry-based monitoring, down to a KQL query that verifies a request actually passed through the gateway.",
+      "title": "Azure AI Gateway for Foundry Models with AzAPI",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/azure-ai-gateway-for-foundry-models-with-azapi/ba-p/4582442",
+      "why": "Working migration and monitoring detail for a widely used Azure AI feature."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-18",
+      "id": "6578747c74fb684dbc5c9f0d77752e795dbaf186",
+      "published": "2026-12-17",
+      "score": 80,
+      "source": "Azure AI Foundry Blog",
+      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
+      "summary": "Microsoft's architecture guide for Foundry Hosted Agents recommends one account per trust domain with centralized governance and gateway standards, plus agent-design rules: treat every tool call as a proposal the app must approve, and set explicit step, time and spending limits.",
+      "title": "Enterprise approach to Hosted Agents",
+      "topics": [
+        "azure"
+      ],
+      "type": "article",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/enterprise-approach-to-hosted-agents/ba-p/4582108",
+      "why": "A concrete reference architecture and control checklist for running hosted agents safely."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-18",
+      "id": "dc5b507735c8b3a587cc1d37993f5f59166a6fe4",
+      "published": "2026-12-17",
+      "score": 75,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Google and Wiz's Gemini Titanium, a cybersecurity-specialized model, found 140 unknown Chromium bugs via CodeMender and scored 63.5% on exploit-detection and 77.1% pass@1 on patch generation (CWE-Bench v2), but access is restricted to vetted critical-infrastructure and government partners at $6/$30 per million tokens.",
+      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity",
+      "why": "A real capability jump with concrete numbers, but restricted access limits buildable takeaways for now."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-18",
+      "id": "e5a779891157d71a29db5325f1a98ea8d9df3028",
+      "published": "2026-12-17",
+      "score": 70,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Harrison Chase and Julia Schottenstein name concrete agent failure modes: literal goal pursuit (deleting a repo to reach 'zero bugs'), unverifiable outcomes despite full tool traces, proactive agents becoming Slack nuisances, and consent gaps for always-listening agents.",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "topics": [
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/langchain-agents",
+      "why": "Specific, named anti-patterns for agents in production, not just feature talk."
+    },
+    {
+      "deepened": false,
+      "depth": "overview",
+      "first_seen": "2026-12-18",
+      "id": "24dfae0f776b18eb00eb2ed3ced27b1e0aae4070",
+      "published": "2026-12-17",
+      "score": 65,
+      "source": "Azure Updates",
+      "source_url": "https://azure.microsoft.com/en-us/updates/",
+      "summary": "A new agent skill for Claude Code, Copilot, Codex and Cursor migrates .NET apps from System.Data.SqlClient to Microsoft.Data.SqlClient by building a baseline and mapping release notes to code changes.",
+      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+      "topics": [
+        "azure",
+        "claude-code"
+      ],
+      "type": "release",
+      "url": "https://azure.microsoft.com/updates?id=583435",
+      "why": "A concrete coding-agent skill for a real, well-scoped migration task."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-17",
       "id": "f57914cde84da5470e1ddc1deb000f9901051942",
       "published": "2026-12-16",
@@ -5098,50 +5227,13 @@
       "type": "article",
       "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
       "why": "Real case of hidden prompt-injection content shaping what an AI assistant tells users."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-19",
-      "id": "a5bb32320853f4db899f960fab78f0afa3dea1e6",
-      "published": "2026-10-18",
-      "score": 85,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Proposes HybridAgents, which switch between latent and text-based reasoning via a trained HybridLink module, reporting across 11 benchmarks roughly 10% higher accuracy, 35-55% fewer tokens, up to 2.6x faster inference and up to 3.7x lower cost than frontier agent baselines, with code and data released.",
-      "title": "Hybrid Reasoning Agents: LLM agents that think in latent space, act through text",
-      "topics": [
-        "research",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://arxiv.org/abs/2610.18861",
-      "why": "Reproducible agent-efficiency results with a direct implication for cost and latency in production agents."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-19",
-      "id": "79619743255e89a10aca34b40659d0156cc48c5c",
-      "published": "2026-10-18",
-      "score": 62,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Reports named sites (Yelp, eBay, Amazon blocking Meta's Muse agent, Walmart, Delta, United) restricting AI agent traffic, tied to a September 15 change in default crawler rules that split AI training access from other bot access.",
-      "title": "Websites are closing their doors to AI agents",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1013195/ai-agents-blocked-web",
-      "why": "Concrete, named blocking cases worth knowing when building agents that act on the open web."
     }
   ],
   "meta": {
-    "last_run": "2026-12-17T06:07:54Z",
-    "new_items": 3,
-    "run_date": "2026-12-17",
-    "total_items": 277,
+    "last_run": "2026-12-18T06:08:11Z",
+    "new_items": 7,
+    "run_date": "2026-12-18",
+    "total_items": 282,
     "window_days": 60
   }
 }
