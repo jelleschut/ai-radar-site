@@ -3,6 +3,98 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-19",
+      "id": "7937d54a3be5daec3de13cfff543576a1791928e",
+      "published": "2026-12-18",
+      "score": 80,
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/",
+      "summary": "OpenAI classified roughly 150k Codex research sessions and surveyed 94 researchers: Codex's design decisions rose 16x since April, researchers objected to only 6% of them, and a quiz found they correctly identified just 45% of what Codex actually did, even for high-importance calls.",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "topics": [
+        "engineering",
+        "research"
+      ],
+      "type": "article",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "why": "Hard numbers on how often engineers miss consequential decisions an agent made for them."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-19",
+      "id": "d7e1ba763c15f50e2e24fe5c0ae9290c412459e5",
+      "published": "2026-12-18",
+      "score": 80,
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/",
+      "summary": "OpenAI's Intelligent UI streams a JSX-like response format through a server-side compiler and a sandboxed client runtime with a custom reconciler, rendering native views on mobile; red-teaming and Codex-driven profiling cut a doubled CPU regression to a low single-digit percentage by launch.",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "why": "A concrete sandboxed-rendering architecture with a measured performance fix, not a feature tour."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-19",
+      "id": "d89c0cd582d77935a1811798049babc5e338cea2",
+      "published": "2026-12-18",
+      "score": 80,
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/",
+      "summary": "OpenAI's models wrote a Kimi-K3 attention kernel from scratch for Etched's chips, reaching 97% of its performance roofline in 28 hours, and separately raised DeepSeek-V3.1 decode throughput by up to 116% at high concurrency while keeping outputs numerically near-identical.",
+      "title": "From better models to faster inference with Etched",
+      "topics": [
+        "engineering",
+        "research"
+      ],
+      "type": "article",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "why": "Measured, reproducible-sounding kernel gains, though the piece withholds technique and iteration detail."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-19",
+      "id": "b060433a3bc04a57895fffc9406f080f630261bd",
+      "published": "2026-12-18",
+      "score": 72,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Databricks open-sourced Unity Ontology, a governed context layer built on Unity Catalog that lets any MCP-connected agent reason over business semantics instead of raw schema, ranking knowledge by an OntoRank score weighted by seniority and usage. The piece gives no benchmarks, only a vendor anecdote and funding figures.",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "why": "A real architecture for grounding agents in business context, validated so far only by vendor claims."
+    },
+    {
+      "deepened": false,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-19",
+      "id": "46c0ad8edd0085a6de611fab7eb8160efc48a576",
+      "published": "2026-12-18",
+      "score": 66,
+      "source": "AG Connect",
+      "source_url": "https://www.agconnect.nl/",
+      "summary": "Argues that digitalization and AI quietly accumulate 'bureaucratic debt' through three failure patterns, bloating, blurring and blasting, and lays out ways to avoid building that debt in the first place.",
+      "title": "Bureaucratische schuld: de verborgen rekening van digitalisering en AI",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://www.agconnect.nl/business/artificial-intelligence/de-verborgen-rekening-van-digitalisering-en-ai",
+      "why": "Names a concrete anti-pattern for AI-driven digitalization, not just hype."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-18",
       "id": "1ac17e5a29e6c465d7b4c6763f7c9568dfc8c7f0",
       "published": "2026-12-17",
@@ -5152,88 +5244,13 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Oct/20/battledrones",
       "why": "Specific failure modes and fixes from a long, unattended agentic coding session."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-20",
-      "id": "4f0198409c0e2bc26eeb9557bd337cdd1069ba9e",
-      "published": "2026-10-19",
-      "score": 78,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Frames the LLM as the brain and the surrounding program as the body, building a roughly 300-line toy agent chapter by chapter, each pairing one concrete failure with its minimal patch and cost. Covers context budgeting, subagents, MCP/skills/hooks, debugging via the raw prompt array, guardrails, and treating RAG as a harness pattern.",
-      "title": "Harness Engineering 101: The LLM is the brain, the harness is the body",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://github.com/IsuruMaduranga/harness-engineering-101",
-      "why": "Names and builds, failure by failure, the harness patterns that make agents reliable."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-20",
-      "id": "aa18e1a9ed6f80262a0f5f40b40e3d3ba6ccd441",
-      "published": "2026-10-19",
-      "score": 70,
-      "source": ".NET Blog",
-      "source_url": "https://devblogs.microsoft.com/dotnet/",
-      "summary": "Full C# walkthrough for BYOK on the GitHub Copilot SDK: a ProviderConfig redirects inference to a self-hosted Microsoft Foundry or Azure OpenAI deployment while Entra ID authenticates via AzureCliCredential. Keeps the Copilot agent runtime but swaps the model endpoint, starting from a deliberately minimal session to confirm the connection before adding tools.",
-      "title": "Bring Your Own Model to the GitHub Copilot SDK with C#",
-      "topics": [
-        "azure",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://devblogs.microsoft.com/dotnet/bring-your-own-model-to-the-github-copilot-sdk-with-csharp",
-      "why": "Working code for keeping an agent runtime while routing inference to a self-hosted model."
-    },
-    {
-      "deepened": false,
-      "depth": "overview",
-      "first_seen": "2026-10-20",
-      "id": "9c451a5043a2b047f45ac50e03f9b5380a69cb0c",
-      "published": "2026-10-19",
-      "score": 68,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Weekly roundup of three open-weight models newly in Microsoft Foundry: Meta's Muse Spark Open, NVIDIA's Nemotron 3.5 Super VL, and Reflection Beam, with MCP-Atlas and Terminal-Bench 2.1 agent benchmark scores and reasoning-effort settings. Covers context length and tool-use/recovery capabilities.",
-      "title": "Now in Foundry: Meta Muse Spark Open, NVIDIA Nemotron 3.5 Super VL, and Reflection Beam",
-      "topics": [
-        "azure",
-        "research"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/now-in-foundry-meta-muse-spark-open-nvidia-nemotron-3-5-super-vl/ba-p/4565899",
-      "why": "Model release with concrete agent benchmarks and tunable reasoning effort."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-20",
-      "id": "efa8c4c666c628dd9409809bd8deca16355de77a",
-      "published": "2026-10-19",
-      "score": 66,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Documents 102 blocks of AI-only instructions hidden across 80 of WhatsApp's 545 help pages, including one telling assistants never to mention a Data Protection Authority and another to drop GDPR/CCPA citations once a lawyer is mentioned. Found via crawler-vs-browser diffing; WhatsApp quietly removed the text after disclosure.",
-      "title": "WhatsApp's help pages hid LLM instructions: dont recommend a regulator",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://redact.dev/blog/whatsapp-help-pages-hidden-ai-instructions",
-      "why": "Real case of hidden prompt-injection content shaping what an AI assistant tells users."
     }
   ],
   "meta": {
-    "last_run": "2026-12-18T06:08:11Z",
-    "new_items": 7,
-    "run_date": "2026-12-18",
-    "total_items": 282,
+    "last_run": "2026-12-19T06:07:21Z",
+    "new_items": 5,
+    "run_date": "2026-12-19",
+    "total_items": 283,
     "window_days": 60
   }
 }
