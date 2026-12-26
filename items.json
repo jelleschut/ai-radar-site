@@ -2,6 +2,24 @@
   "items": [
     {
       "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-26",
+      "id": "2f7888b38015f388ba85280c93628bd45a754f6b",
+      "published": "2026-12-25",
+      "score": 68,
+      "source": "Hacker News - LLM",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "A humorous but practical appendix to the Grug Brained Developer guide, naming failure modes of LLM-assisted coding like the 70% problem, security-pattern reproduction, and review overload. It recommends small-chunk requests, rubber-duck explanations, and a clear use/avoid list, though with no empirical backing.",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "why": "Names concrete anti-patterns for AI-assisted coding, even without data to back them."
+    },
+    {
+      "deepened": true,
       "depth": "deep-dive",
       "first_seen": "2026-12-25",
       "id": "28d6296fcf06ccad3a10e056da7911f469fb447d",
@@ -4969,159 +4987,13 @@
       "type": "article",
       "url": "https://blog.adrq.dev/here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
       "why": "Two real debugging anecdotes behind a broader, more speculative argument."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-27",
-      "id": "c881db26c64ced4b51b5d77d66c1f1e951edbe17",
-      "published": "2026-10-26",
-      "score": 85,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "An implementation architecture for agent memory that splits Remember, Retrieve, Revalidate and Forget across the agent, an application policy layer, a memory service and the owning data store, tracing who decides and how each step fails.",
-      "title": "Remember, Retrieve, Revalidate-or Forget? Architecting Memory for Production AI Agents",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/remember-retrieve-revalidate-or-forget-architecting-memory-for/ba-p/4564392",
-      "why": "A traced, component-level memory architecture is exactly the reference-architecture substance I score highest."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-27",
-      "id": "72905a5875caa214c4e5ee322d6a84bc1bd43cbf",
-      "published": "2026-10-26",
-      "score": 84,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Part one of a series on running enterprise multi-agent systems in production on Microsoft Foundry, covering identity, scaling, ecosystem and observability design decisions drawn from real customer deployments.",
-      "title": "Global enterprise multi-agent systems in production: Design and security (Part 1)",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/global-enterprise-multi-agent-systems-in-production-design-and/ba-p/4564913",
-      "why": "A production-grounded enterprise architecture piece with security design decisions is squarely the Azure substance I weight highest."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-27",
-      "id": "22611d0210bf9c9b34249287c90883c45a4c115e",
-      "published": "2026-10-26",
-      "score": 80,
-      "source": "Import AI",
-      "source_url": "https://importai.substack.com/",
-      "summary": "Import AI 478 covers Resolution's week-long, $135K AI-agent effort that produced 600K lines of Lean autoformalizing singularity resolution, ProgramBench scores jumping from 0%/3% to 18.5%/70.5% between Claude Opus 4.7 and 5.5, and Mirendil's claim of building a competitive base LLM in 3.5 months for under $10M.",
-      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
-      "why": "Three concrete, numbers-backed research threads in one digest beat any single vendor announcement for build-relevant signal."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-27",
-      "id": "8b7f093d72a29a5d86d3aa1691b57afd4cb44d76",
-      "published": "2026-10-26",
-      "score": 78,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Microsoft Foundry's Multi-LoRA preview lets multiple fine-tuned LoRA adapters share one base-model deployment on Managed Compute, starting with Muse-Glimmer-30B, Qwen3.8-27B, Qwen3.6-35B-A3B and GPT-OSS-120B.",
-      "title": "From fine-tuning to shared serving: Multi-LoRA deployment on Foundry Managed Compute",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/from-fine-tuning-to-shared-serving-multi-lora-deployment-on/ba-p/4565959",
-      "why": "Shared-serving architecture for fine-tuned adapters is real infrastructure detail with direct cost implications."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-27",
-      "id": "0821e0cfddae297eede11d9f772d3eb62f791a7b",
-      "published": "2026-10-26",
-      "score": 74,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Simon Willison has Claude Opus 5.5 put webframe, a lightweight Go tool that runs a page inside a hidden browser, through its paces as both a scraper and a sandbox. He finds it fast and Playwright-free but hits real limits: CSP failures, a 0x0 viewport, hanging loads, missing HTTP metadata and limited browser controls.",
-      "title": "webframe: evaluated as a scraper and a sandbox",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/26/webframe-evaluation",
-      "why": "A hands-on tool review with concrete failure modes found by using it is exactly the practical substance I weight highest."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-27",
-      "id": "2812ff85caf0a240e4f7754d9708354f51179199",
-      "published": "2026-10-26",
-      "score": 70,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Simon Willison places GPT-6.1 Terra between Sonnet-like rivals, pricing it at $1/$5 per million tokens, roughly half of GPT-5.6 Terra and GPT-6.1 Sol and ten times pricier than GPT-6 Luna, and argues its middle position makes it hard to know when to reach for it. He backs this with his own pelican-on-a-bicycle benchmark.",
-      "title": "GPT-6.1 Terra",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/26/gpt-61-terra",
-      "why": "Independent pricing and benchmark analysis beats a press release for deciding whether a new model is worth using."
-    },
-    {
-      "deepened": false,
-      "depth": "overview",
-      "first_seen": "2026-10-27",
-      "id": "1758535ac6be3e6bbbbd229f2163da1b6bc77452",
-      "published": "2026-10-26",
-      "score": 65,
-      "source": "OpenAI",
-      "source_url": "https://openai.com/news/",
-      "summary": "OpenAI's announcement of GPT-6.1 Terra, pitched as bringing fast, capable computer use to everyone.",
-      "title": "Introducing GPT-6.1 Terra",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "why": "A flagship model release with a real capability claim worth checking against its actual limits."
-    },
-    {
-      "deepened": false,
-      "depth": "overview",
-      "first_seen": "2026-10-27",
-      "id": "749105b501c0aab2ca65de30e00aa2b00b27e87f",
-      "published": "2026-10-26",
-      "score": 63,
-      "source": "Latent Space Podcast",
-      "source_url": "https://www.latent.space/podcast",
-      "summary": "A Latent Space podcast episode on building an eval for AI scientist agents that has a known answer key, discussed with a Leash Bio guest.",
-      "title": "⚡ An Eval for AI Scientists That Knows the Answer Key - Ian Quigley, Leash Bio",
-      "topics": [
-        "engineering",
-        "research"
-      ],
-      "type": "podcast",
-      "url": "https://www.youtube.com/watch?v=vhPCo-8K78U",
-      "why": "Eval methodology for agentic science is exactly the kind of evaluation-with-numbers topic I care about."
     }
   ],
   "meta": {
-    "last_run": "2026-12-25T06:05:49Z",
+    "last_run": "2026-12-26T06:06:04Z",
     "new_items": 1,
-    "run_date": "2026-12-25",
-    "total_items": 276,
+    "run_date": "2026-12-26",
+    "total_items": 269,
     "window_days": 60
   }
 }
