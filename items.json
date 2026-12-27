@@ -2,6 +2,25 @@
   "items": [
     {
       "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-27",
+      "id": "a7f60aba24dc3c286e6a2a2c218978104ef95481",
+      "published": "2026-12-26",
+      "score": 88,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Goodfire's CTO describes activation probes that flag when a model is likely to reward-hack mid-task; resampling from flagged points produced hacks 28.6% of the time versus 1.1% from matched controls. Also covers activation compression over 100x and a new attention-interpretability experiment.",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "topics": [
+        "research",
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/goodfire-2",
+      "why": "A reward-hacking detection method with a measured effect size, exactly the agent-evaluation research I track."
+    },
+    {
+      "deepened": true,
       "depth": "overview",
       "first_seen": "2026-12-26",
       "id": "2f7888b38015f388ba85280c93628bd45a754f6b",
@@ -4895,105 +4914,13 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Oct/28/github-octoverse-2026",
       "why": "Real usage numbers quantifying agentic coding's industry-wide impact, with a disclosed methodology."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-28",
-      "id": "62b1fcdba263ec2da2b2a051c1fe220065c7bfb5",
-      "published": "2026-10-27",
-      "score": 82,
-      "source": "Hacker News - LLM",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "An offline desktop app pairs a hardware-tiered local LLM with a cited, locally indexed reference library, capping reasoning tokens and deduplicating retrieval to avoid runaway loops. Ships blind-graded accuracy scores per model tier and documents failure modes like fabricated citation formats.",
-      "title": "Survival LLM: AI assistant and emergency library that runs on your own computer",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://www.brangus.io/survival-llm",
-      "why": "A concrete, cited local-RAG deployment pattern with measured tradeoffs by hardware tier."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-28",
-      "id": "3bd3315ede2e153c4a4fa59ab2282d8fc034f25f",
-      "published": "2026-10-27",
-      "score": 80,
-      "source": "The Pragmatic Engineer",
-      "source_url": "https://newsletter.pragmaticengineer.com/",
-      "summary": "Traces ResolveAI's three on-call-agent architectures in two years, from a scripted pipeline to a multi-agent design with investigator, verifier and communicator roles that fixed a single agent's self-confirmation bias. Covers concrete failure modes, timing data from Stripe, and design lessons across Monzo, OpenAI, Stripe and Google, though the deepest accuracy evidence sits behind a paywall.",
-      "title": "AI SRE: what is it, how could it change on-call – and does it work?",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://newsletter.pragmaticengineer.com/p/ai-sre",
-      "why": "Grounded in real multi-company architecture evolution and named failure modes."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-29",
-      "id": "6dd70bb9a79dbb69f3a20df4780c544753e309a0",
-      "published": "2026-10-27",
-      "score": 74,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Walks through running OpenCode against a local Qwen3.5 model via Ollama fully offline, with concrete config for context length, approvals and blocked web tools, verified by fixing a bug under an existing test.",
-      "title": "Coding From the Himalayas With an Offline AI Agent",
-      "topics": [
-        "engineering",
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://latent.space/p/offline-coding",
-      "why": "Reproducible offline-agent setup with real config and a verified lesson on keeping tasks small."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-28",
-      "id": "92d59b5f29cbe931f5d3b9ed91f3b96db54c9e88",
-      "published": "2026-10-27",
-      "score": 70,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Part 2 of a Foundry series on hosted multi-agent systems, giving seven practices for proving a tested release reaches users across regions, protecting diagnostic data, measuring real outcomes, and rehearsing recovery. Could not fetch the full page or find it via search, so this score rests on the excerpt alone.",
-      "title": "Global enterprise multi-agent systems in production: Release and operations (Part 2)",
-      "topics": [
-        "azure",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/global-enterprise-multi-agent-systems-in-production-release-and/ba-p/4564916",
-      "why": "Reads as solid production-ops guidance, but unverified beyond the excerpt."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-28",
-      "id": "8af34d90d669e0eb5175a0f0f34708f215ce5606",
-      "published": "2026-10-27",
-      "score": 64,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Argues that owning agent-built systems depends on knowing enough to spot trouble, illustrated by two anecdotes: untangling an agent's correct-but-tangled single-file code, and re-architecting a failing agent orchestrator around a level-triggered state machine. Mostly opinion on engineer training, with two concrete fixes as evidence.",
-      "title": "Here be monsters: What do you still need to know when agents do the work?",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://blog.adrq.dev/here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
-      "why": "Two real debugging anecdotes behind a broader, more speculative argument."
     }
   ],
   "meta": {
-    "last_run": "2026-12-26T06:06:04Z",
+    "last_run": "2026-12-27T06:04:36Z",
     "new_items": 1,
-    "run_date": "2026-12-26",
-    "total_items": 269,
+    "run_date": "2026-12-27",
+    "total_items": 265,
     "window_days": 60
   }
 }
