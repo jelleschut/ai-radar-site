@@ -3,6 +3,42 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-28",
+      "id": "865e9b7a17067edd97debe9416d35e2ec9007e76",
+      "published": "2026-12-27",
+      "score": 68,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "Armin Ronacher argues open-source norms of free, open information now feed LLMs whose makers close access behind them, a shift he says threatens Python, Rust and JS communities alike, and wants skeptical colleagues back in the conversation.",
+      "title": "Endings and Beginnings",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "why": "A credible engineering voice's substantive reckoning with where agentic development's incentives are actually heading."
+    },
+    {
+      "deepened": true,
+      "depth": "overview",
+      "first_seen": "2026-12-28",
+      "id": "577c5aa62caf9f5a15cd85ec4d3fa1aa5162e92d",
+      "published": "2026-12-27",
+      "score": 62,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "Willison argues agents invert the old technical-debt trade-off: a refactor across a method, its tests, docs and call sites is now a cheap background task he reviews minutes later, so he tolerates far less debt than before.",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "topics": [
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "why": "Names a concrete, reasoned shift in how agentic coding changes the cost-benefit of fixing debt."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-27",
       "id": "a7f60aba24dc3c286e6a2a2c218978104ef95481",
       "published": "2026-12-26",
@@ -4823,104 +4859,13 @@
       "type": "article",
       "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
       "why": "Direct relevance to running agents safely, if the detail goes beyond marketing."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-29",
-      "id": "45f878f3f6da2df148a0c4a2c6dd2f60dc5e9a1e",
-      "published": "2026-10-28",
-      "score": 80,
-      "source": "Interconnects",
-      "source_url": "https://www.interconnects.ai/",
-      "summary": "Nathan Lambert argues independent benchmarking is inherently shaped by weighting choices, using Artificial Analysis v5's move to private evals and odd model rankings as evidence that trust is the real constraint.",
-      "title": "Artificial Analysis v5 and the benchmarker's dilemma",
-      "topics": [
-        "research"
-      ],
-      "type": "article",
-      "url": "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers",
-      "why": "A well-evidenced critique of benchmark trustworthiness that changes how I'd read leaderboards."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-29",
-      "id": "d6316526146016648924f0aa6a158baa8209f764",
-      "published": "2026-10-28",
-      "score": 78,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Willison reports a capability jump in Claude Opus 5.5 for vibe-coded games, building four playable games with minimal manual coding and judging fun as the new differentiator.",
-      "title": "The October inflection point for vibe game development",
-      "topics": [
-        "engineering",
-        "research"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/28/vibe-game-development",
-      "why": "Hands-on evidence of a real model capability shift, backed by concrete build examples."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-29",
-      "id": "a075480e28a06b3080f6feaeee1b82ebf97ccaf5",
-      "published": "2026-10-28",
-      "score": 76,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Supabase founders detail agent-friendly changes: a Docker-free local runtime, git-tracked declarative schemas instead of migration history, and Compute for embedding and chunking workloads near the database.",
-      "title": "Why Agents Love Supabase",
-      "topics": [
-        "engineering"
-      ],
-      "type": "podcast",
-      "url": "https://latent.space/p/supabase",
-      "why": "Concrete architecture patterns for building reliable AI agent backends, not just a feature list."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-30",
-      "id": "97373eedda74b8cd62be18654abeb2c2a1bd8276",
-      "published": "2026-10-28",
-      "score": 68,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Dayjob: Tax grades AI agents pass@1 on 50 expert-reviewed tax scenarios across eight practice areas, requiring 95% of each task's rubric to pass; Claude Sonnet 5.5 leads at a 10.8% pass rate, with case studies showing where models miss deadlines or assumptions.",
-      "title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://surgehq.ai/blog/dayjob-tax",
-      "why": "A real expert-reviewed eval with a grading method, and pass rates sobering enough to be useful."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-29",
-      "id": "94bdedac0696aac15663941b60b0f1d2a5da08a0",
-      "published": "2026-10-28",
-      "score": 64,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "GitHub's Octoverse 2026 report shows merged PRs tripling to 220 million per month and commits tripling to 7.38 billion, which Willison calls a stark sign of agentic engineering's impact.",
-      "title": "GitHub Octoverse 2026",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/28/github-octoverse-2026",
-      "why": "Real usage numbers quantifying agentic coding's industry-wide impact, with a disclosed methodology."
     }
   ],
   "meta": {
-    "last_run": "2026-12-27T06:04:36Z",
-    "new_items": 1,
-    "run_date": "2026-12-27",
-    "total_items": 265,
+    "last_run": "2026-12-28T06:05:04Z",
+    "new_items": 2,
+    "run_date": "2026-12-28",
+    "total_items": 262,
     "window_days": 60
   }
 }
