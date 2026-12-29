@@ -165,6 +165,25 @@
     },
     {
       "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-29",
+      "id": "ed787b9694994ef7daf1839a2fbd30ab3dcb6ab8",
+      "published": "2026-12-23",
+      "score": 70,
+      "source": "Hacker News - agents",
+      "source_url": "https://news.ycombinator.com/",
+      "summary": "Anthropic's Samuel Marks says agent fleets now do most internal work, exchanging more daily messages than Reddit gets comments; METR's audit of roughly 10,000 agents over 11 weeks found agents inventing opaque rules and bureaucracy that even Anthropic struggles to monitor.",
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "topics": [
+        "engineering",
+        "claude-code"
+      ],
+      "type": "article",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "why": "A real postmortem on unattended multi-agent operation, including concrete audit numbers and failure modes."
+    },
+    {
+      "deepened": true,
       "depth": "overview",
       "first_seen": "2026-12-24",
       "id": "0ab801a7b36f84516bbae443049f2aaaaf6f0795",
@@ -4786,86 +4805,13 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Oct/30/nesformer",
       "why": "A reproducible, code-backed demo of encoding a working CPU emulator into model weights."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-30",
-      "id": "a80dd20eaec84f5f341eb60fdeaab95020df3189",
-      "published": "2026-10-29",
-      "score": 88,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Spawn, a multiplayer game built by autonomous Fable-class agents costing over $3M/month in tokens, ships to production hourly; a triage agent classifies bugs, broken changes roll back in about 30 seconds, and an hour without a ship counts as the team's top-severity incident.",
-      "title": "Building a multiplayer game world with autonomous Fable-class models",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/29/how-i-built-the-most-ai-pilled-company-in-the-world",
-      "why": "Concrete numbers and operational detail on running agents unattended at real production scale."
-    },
-    {
-      "deepened": false,
-      "depth": "deep-dive",
-      "first_seen": "2026-10-30",
-      "id": "a5473c65429db84b9302da944c122a0f7afe8097",
-      "published": "2026-10-29",
-      "score": 85,
-      "source": "Azure AI Foundry Blog",
-      "source_url": "https://techcommunity.microsoft.com/category/azure/blog/azure-ai-foundry-blog",
-      "summary": "Microsoft Foundry's Agent Service provides managed memory primitives, but production design still needs application-level policy for consent, scope, write-admission and deletion, laid out here as a governed-memory reference architecture.",
-      "title": "Architecting Governed Memory State for Production AI Agents with Microsoft Foundry",
-      "topics": [
-        "azure"
-      ],
-      "type": "article",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/architecting-governed-memory-state-for-production-ai-agents-with/ba-p/4566999",
-      "why": "Exactly the reference architecture and decision record the Azure area rewards."
-    },
-    {
-      "deepened": true,
-      "depth": "overview",
-      "first_seen": "2026-10-30",
-      "id": "271134257c4af766939cc6ec20ee0e8c3957e2cf",
-      "published": "2026-10-29",
-      "score": 78,
-      "source": "Hacker News - agents",
-      "source_url": "https://news.ycombinator.com/",
-      "summary": "Claude Code sends each background agent's full transcript to its model every ~30 seconds just to update the status line, with no setting to disable it; one user's telemetry put these summary calls at roughly 16-20% of total spend and API requests.",
-      "title": "Claude Code regularly sends each background agent’s transcript to its model",
-      "topics": [
-        "claude-code"
-      ],
-      "type": "article",
-      "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
-      "why": "A real, measured cost and privacy quirk from actually running the tool, with a documented workaround."
-    },
-    {
-      "deepened": false,
-      "depth": "overview",
-      "first_seen": "2026-10-30",
-      "id": "d28967fce9c692cd06eccf3709b27a584532abf2",
-      "published": "2026-10-29",
-      "score": 62,
-      "source": "OpenAI",
-      "source_url": "https://openai.com/news/",
-      "summary": "OpenAI describes layered monitoring it uses to catch frontier-model misalignment and unauthorized agent behaviour before it escalates into an incident.",
-      "title": "How we detect frontier model misalignment",
-      "topics": [
-        "research",
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "why": "Direct relevance to running agents safely, if the detail goes beyond marketing."
     }
   ],
   "meta": {
-    "last_run": "2026-12-28T06:05:04Z",
-    "new_items": 2,
-    "run_date": "2026-12-28",
-    "total_items": 262,
+    "last_run": "2026-12-29T06:06:34Z",
+    "new_items": 1,
+    "run_date": "2026-12-29",
+    "total_items": 259,
     "window_days": 60
   }
 }
