@@ -3,6 +3,42 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2026-12-31",
+      "id": "24f592463e8d365a092ad9ac1bfbd7ac9cacfb39",
+      "published": "2026-12-30",
+      "score": 78,
+      "source": "Latent Space",
+      "source_url": "https://www.latent.space/",
+      "summary": "Commure's CTO walks through the agent pipeline behind healthcare billing - scheduling, eligibility, coding, claims and appeals - and names real failure modes like silent underpayment and insurer bot bans, plus lessons on prioritizing first-pass accuracy.",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "topics": [
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure",
+      "why": "Concrete production lessons and named failure modes from running agents in a messy, high-stakes domain."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2026-12-31",
+      "id": "3b315410390b314c944302b9fe2286b656f91eec",
+      "published": "2026-12-30",
+      "score": 78,
+      "source": "Latent Space Podcast",
+      "source_url": "https://www.latent.space/podcast",
+      "summary": "Commure's Dhruv Parthasarathy explains the agent stack automating healthcare billing - eligibility, coding, claims, appeals - and the failure modes, like silent underpayment and insurer bot bans, a production team actually hit.",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "topics": [
+        "engineering"
+      ],
+      "type": "podcast",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure",
+      "why": "Same hard-won lessons on shipping billing agents, as the full audio interview."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-30",
       "id": "6dcb883e8d2b7d810927054298373ded4f9667e6",
       "published": "2026-12-29",
@@ -4712,67 +4748,13 @@
       "type": "article",
       "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence",
       "why": "A concrete lesson in checking survey question changes before trusting an AI-adoption trend line."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-11-01",
-      "id": "dd35d009aad680f7bdb8901c179d770026e55ae7",
-      "published": "2026-10-31",
-      "score": 85,
-      "source": "Simon Willison",
-      "source_url": "https://simonwillison.net/",
-      "summary": "Parameter Labs escaped ChatGPT's sandboxed HTML-preview iframes by sending postMessage to a parent handler that wrote content via innerHTML, then exploited OpenAI's CSP YouTube allowlist to get script execution on the ChatGPT origin. That let an attacker exfiltrate any signed-in user's data via a crafted share url; OpenAI paid a $5,000 bounty.",
-      "title": "How We Took Over ChatGPT Accounts",
-      "topics": [
-        "engineering"
-      ],
-      "type": "article",
-      "url": "https://simonwillison.net/2026/Oct/31/how-we-took-over-chatgpt-accounts",
-      "why": "A concrete sandbox-escape chain with specific lessons: don't trust postMessage from sandboxed frames, avoid innerHTML, and audit CSP allowlists."
-    },
-    {
-      "deepened": true,
-      "depth": "deep-dive",
-      "first_seen": "2026-11-01",
-      "id": "18eadc7cf156685b55ca4e73883234836ff72d19",
-      "published": "2026-10-31",
-      "score": 80,
-      "source": "Latent Space",
-      "source_url": "https://www.latent.space/",
-      "summary": "Arca built its own agent harness that routes tasks to models by internal benchmark, with persistent memory tracking state, next steps and ownership across tasks spanning up to ten days. Agents run sandboxed, propose rather than execute money moves, and a meta-agent loop uses advisor feedback to suggest harness changes.",
-      "title": "Agents Prompt People: Using Agents for Long-Horizon Financial Work",
-      "topics": [
-        "engineering"
-      ],
-      "type": "podcast",
-      "url": "https://latent.space/p/arca",
-      "why": "Concrete design for long-horizon agent harnesses: persistent memory, deterministic guardrails, and keeping money decisions with humans."
-    },
-    {
-      "deepened": false,
-      "depth": "overview",
-      "first_seen": "2026-11-01",
-      "id": "5f40cd25abec6b51a68c3d3567fc36a7506d094d",
-      "published": "2026-10-31",
-      "score": 62,
-      "source": "Latent Space Podcast",
-      "source_url": "https://www.latent.space/podcast",
-      "summary": "Interview with OpenAI's Head of Financial Services on building ChatGPT for finance workflows. Excerpt gives no detail beyond the premise.",
-      "title": "⚡ Building ChatGPT for Finance — Joseph Kim, OpenAI's Head of Financial Services",
-      "topics": [
-        "engineering"
-      ],
-      "type": "podcast",
-      "url": "https://www.youtube.com/watch?v=v-d1WTqIULs",
-      "why": "Vendor-adjacent interview; relevant domain but substance unconfirmed from excerpt alone."
     }
   ],
   "meta": {
-    "last_run": "2026-12-30T06:07:16Z",
+    "last_run": "2026-12-31T06:07:53Z",
     "new_items": 2,
-    "run_date": "2026-12-30",
-    "total_items": 257,
+    "run_date": "2026-12-31",
+    "total_items": 256,
     "window_days": 60
   }
 }
