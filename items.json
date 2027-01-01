@@ -3,6 +3,61 @@
     {
       "deepened": true,
       "depth": "deep-dive",
+      "first_seen": "2027-01-01",
+      "id": "ea2319d768610080589a1027f435d21faa3e7d33",
+      "published": "2026-12-31",
+      "score": 85,
+      "source": "Ahead of AI",
+      "source_url": "https://magazine.sebastianraschka.com/",
+      "summary": "A data-driven survey of 2026's open-weight LLM landscape: attention/MoE architecture trends across 110 models, training-token growth, the 3-6 month open-weight-vs-proprietary gap, and 2027 predictions.",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "why": "Organises the field with concrete architecture and training statistics rather than vibes."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2027-01-01",
+      "id": "34469059a7d0684cf8bffc161ed1057ce828d14b",
+      "published": "2026-12-31",
+      "score": 80,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "unkernel runs a real Linux kernel as native WebAssembly, handling syscalls directly rather than emulating a whole machine, and ships a Rust/Python package (unkernel-rs) for spinning up Linux 7.x micro-VMs via Wasmtime. It's already used to run cheap full Linux machines inside Cloudflare Durable Objects, with clear promise as an agent sandbox.",
+      "title": "unkernel",
+      "topics": [
+        "claude-code",
+        "engineering"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel",
+      "why": "A genuinely new sandboxing mechanism with working code, directly relevant to running agents safely and cheaply."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
+      "first_seen": "2027-01-01",
+      "id": "8b75178096b7165c310601a24d99ab4fb2f2d9b9",
+      "published": "2026-12-31",
+      "score": 70,
+      "source": "Simon Willison",
+      "source_url": "https://simonwillison.net/",
+      "summary": "Grok 5 (1.8T params, 100T training tokens, 220k GPUs/11 days) lands behind top labs on an independent benchmark, while open-weight River-1-Base (2.66T total/52.8B active params) was trained by a four-person team for about $6-7.5M.",
+      "title": "Grok 5 and River-1-Base",
+      "topics": [
+        "research"
+      ],
+      "type": "article",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "why": "Rare concrete training-cost and infra numbers, with the author flagging self-reported benchmark limits."
+    },
+    {
+      "deepened": true,
+      "depth": "deep-dive",
       "first_seen": "2026-12-31",
       "id": "24f592463e8d365a092ad9ac1bfbd7ac9cacfb39",
       "published": "2026-12-30",
@@ -4751,10 +4806,10 @@
     }
   ],
   "meta": {
-    "last_run": "2026-12-31T06:07:53Z",
-    "new_items": 2,
-    "run_date": "2026-12-31",
-    "total_items": 256,
+    "last_run": "2027-01-01T06:06:05Z",
+    "new_items": 3,
+    "run_date": "2027-01-01",
+    "total_items": 259,
     "window_days": 60
   }
 }
